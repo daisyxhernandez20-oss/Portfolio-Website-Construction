@@ -741,6 +741,7 @@ A heatmap of purchase frequency by day of week and segment, and a line chart sho
 **What this means:** The model explains only about 1.3% of the variation in average time between purchases, most of the variation comes from factors not captured in this data.
 :::
 
+![](assets/ro5_metrics.png)
 
 ## AO5: Interpretation {.dense-slide background-image="assets/importance-topic.png" background-size="cover" background-opacity="0.16" .importance-slide}
 
@@ -752,6 +753,7 @@ A heatmap of purchase frequency by day of week and segment, and a line chart sho
 **Takeaway:** How often a customer has purchased matters far more than their age when predicting time between purchases
 :::
 
+![](assets/ro5_importance.png)
 
 ## AO5: Summary Findings {background-image="assets/importance-topic.png" background-size="cover" background-opacity="0.16" .importance-slide}
 
