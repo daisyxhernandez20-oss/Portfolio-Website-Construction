@@ -1,0 +1,114 @@
+---
+title: "Resume"
+pagetitle: "Resume | Daisy Hernandez"
+description: "Resume of Daisy Hernandez: communications and social media experience at Keller Williams Irvine, USDA, USAID, SEC, U.S. Forest Service, and Intern Queen."
+---
+
+::: {.btn-row}
+[Download PDF](files/Hernandez_Daisy_Resume.pdf){.btn-solid download="Hernandez_Daisy_Resume.pdf"}
+[LinkedIn](https://www.linkedin.com/in/daisymariehernandez/){.btn-line}
+:::
+
+## Education
+
+::: {.resume-item}
+::: {.resume-head}
+### California State Polytechnic University, Pomona
+[May 2027]{.when}
+:::
+Master of Science, Digital Marketing
+:::
+
+::: {.resume-item}
+::: {.resume-head}
+### California State University, Long Beach
+[May 2024]{.when}
+:::
+Bachelor of Arts, Communication Studies
+:::
+
+## Experience
+
+::: {.resume-item}
+::: {.resume-head}
+### Front Desk Coordinator · Keller Williams Irvine
+[June 2025 to Present]{.when}
+:::
+[Irvine, CA]{.where}
+
+* Create Instagram and Facebook content that has boosted views and interactions by over 200%
+* Prepare promotional material for meetings, trainings, and office events
+* Maintain internal calendars, rosters, and communication boards
+* Serve as first point of contact for visitors, agents, and clients by phone, email, and in person
+:::
+
+::: {.resume-item}
+::: {.resume-head}
+### Management Analyst Intern · U.S. Department of Agriculture
+[June 2024 to January 2025]{.when}
+:::
+[Washington, D.C.]{.where}
+
+* Supported reporting and tracking of loans, budgets, and grants across RUS Electric, Telecommunications, and Water & Environmental Programs
+* Worked with 20+ electric cooperative Vice Presidents on promotional materials and RSVP lists for several opening events at once
+* Took notes, sent recaps, and tracked project status for Administrators at public engagement events
+:::
+
+::: {.resume-item}
+::: {.resume-head}
+### Brand Ambassador / Lead · Intern Queen
+[September 2023 to November 2024]{.when}
+:::
+[Los Angeles, CA]{.where}
+
+* Produced Instagram content for Albertsons SoCal brands to drive student downloads of their rewards apps
+* Supported Uber Eats and Postmates events with setup, coordination, and breakdown
+:::
+
+::: {.resume-item}
+::: {.resume-head}
+### Strategic Communications Intern · USAID
+[June 2023 to December 2023]{.when}
+:::
+[Washington, D.C.]{.where}
+
+* Captioned and cleared images of the Administrator for public-facing accounts
+* Wrote, edited, and sent weekly news emails to the full Public Affairs department
+* Turned analytics from the Administrator's X account into clear, engaging content
+:::
+
+::: {.resume-item}
+::: {.resume-head}
+### Office of Public Affairs Intern · U.S. Securities and Exchange Commission
+[October 2022 to January 2023]{.when}
+:::
+[Washington, D.C.]{.where}
+
+* Assisted with design and management of internal employee websites
+* Drafted captions and content for Instagram, Twitter, and LinkedIn
+:::
+
+::: {.resume-item}
+::: {.resume-head}
+### Communications & Community Engagement Intern · U.S. Forest Service
+[June 2022 to August 2022]{.when}
+:::
+[Helena, MT]{.where}
+
+* Developed social media content honoring diversity and inclusion efforts
+* Created public messaging strategies for culturally sensitive forest areas
+* Produced web content and promotional materials to attract visitors and volunteers
+:::
+
+## Skills
+
+- Microsoft 365
+- Canva
+- CapCut
+- Flickr
+- Zoom
+- Salesforce
+- Google Analytics
+- R and Quarto
+- SQL
+{.skill-list}

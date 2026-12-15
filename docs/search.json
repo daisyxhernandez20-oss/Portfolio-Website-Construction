@@ -1,0 +1,443 @@
+[
+  {
+    "objectID": "traffic-analytics.html",
+    "href": "traffic-analytics.html",
+    "title": "Website Traffic",
+    "section": "",
+    "text": "Coming soon"
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "R · SQL · Quarto · Machine Learning · Survey Research\nGood content starts with knowing who you’re talking to. These projects are where I practice that: segmenting customers, modeling behavior, testing whether a survey actually measures what it claims, and pulling data with SQL. Everything is built in R and Quarto and published openly on GitHub."
+  },
+  {
+    "objectID": "marketing-analytics.html#customer-segmentation-and-behavior",
+    "href": "marketing-analytics.html#customer-segmentation-and-behavior",
+    "title": "Marketing Analytics",
+    "section": "Customer Segmentation and Behavior",
+    "text": "Customer Segmentation and Behavior\n\n\nGroup Project · IBM 6540\n\nH&M Customer Segmentation\nA five-person team analysis of the H&M Personalized Fashion Recommendations dataset. I led the research objective on whether purchase timing differs across customer segments, and built the slides and talking points for it.\nView the deck →\n\n\n\nRegression & Classification\n\nPredicting Time Between Purchases\nContinuing my H&M objective, I modeled average days between purchases by customer segment. I compared Ridge, Lasso, and Elastic Net in tidymodels and walked through data splitting, recipes, and model evaluation.\nGitHub repo →\n\n\n\nEnsemble Methods\n\nBagging and Boosting Notes\nStudy notes on random forests, AdaBoost, gradient boosting, and XGBoost, with plain-language explanations of how each one decides and when a marketer would use it.\nGitHub repo →"
+  },
+  {
+    "objectID": "marketing-analytics.html#survey-and-customer-insight",
+    "href": "marketing-analytics.html#survey-and-customer-insight",
+    "title": "Marketing Analytics",
+    "section": "Survey and Customer Insight",
+    "text": "Survey and Customer Insight\n\n\nSurvey Research · IBM 6500\n\nEmployees Federal Credit Union (Case 31)\nA series of analyses on member survey data, including reliability testing and factor analysis to check which questions hang together and which underlying attitudes drive member satisfaction.\nView the analysis →\n\n\n\nNonprofit Client · Capstone\n\nFrom Membership to Mission: GEF Donor Journey\nA capstone project for the Glendora Education Foundation, turning $25 “Adopt a STEAM Lab” members into repeat donors. My piece compares digital engagement and giving across existing donors, new October members, and engaged non-members.\nProject repo →"
+  },
+  {
+    "objectID": "marketing-analytics.html#data-skills",
+    "href": "marketing-analytics.html#data-skills",
+    "title": "Marketing Analytics",
+    "section": "Data Skills",
+    "text": "Data Skills\n\n\nSQL · BigQuery\n\nSQL Learning Portfolio\nWorked queries from Introduction to SQL, Introduction to BigQuery, and Intermediate SQL: filtering, aggregating, joins, and CASE logic, each with a short note on the business question behind it.\nView the portfolio →"
+  },
+  {
+    "objectID": "marketing-analytics.html#tools-i-use",
+    "href": "marketing-analytics.html#tools-i-use",
+    "title": "Marketing Analytics",
+    "section": "Tools I use",
+    "text": "Tools I use\n\nR and tidyverse\ntidymodels\nQuarto\nSQL and BigQuery\nShiny\ngt and gtExtras\nGoogle Analytics 4\nGit and GitHub {.skill-list}"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "I make content people stop scrolling for, then I check the numbers.",
+    "section": "",
+    "text": "Social Media · Communications · Analytics\n\n\nI’m Daisy, a social media and communications professional in Southern California. I’ve written for federal public affairs offices, made sponsored content for Albertsons SoCal brands, and grown engagement for a real estate office. Now I’m finishing an M.S. in Digital Marketing at Cal Poly Pomona.\n\nSee my work Resume"
+  },
+  {
+    "objectID": "index.html#what-im-looking-for",
+    "href": "index.html#what-im-looking-for",
+    "title": "I make content people stop scrolling for, then I check the numbers.",
+    "section": "What I’m looking for",
+    "text": "What I’m looking for\nI want a role in social media, publicity, or communications where I own the content calendar, work with media and creative teams, and report on what’s working. I’m strongest where creative work and measurement meet."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "I make content people stop scrolling for, then I check the numbers.",
+    "section": "Education",
+    "text": "Education\nM.S. in Digital Marketing, California State Polytechnic University, Pomona · May 2027 Coursework in customer analytics, survey research, omnichannel retail, and machine learning for marketing.\nB.A. in Communication Studies, California State University, Long Beach · May 2024"
+  },
+  {
+    "objectID": "index.html#experience-highlights",
+    "href": "index.html#experience-highlights",
+    "title": "I make content people stop scrolling for, then I check the numbers.",
+    "section": "Experience highlights",
+    "text": "Experience highlights\n\n\nReal Estate · 2025 to present\n\nKeller Williams Irvine\nI make Instagram and Facebook content for the office and have grown views and interactions by more than 200%.\n\n\n\nFederal Public Affairs · 2022 to 2025\n\nUSDA, USAID, SEC, U.S. Forest Service\nI wrote captions and emails, cleared images, and turned account analytics into content for public-facing government channels.\n\n\n\nBrand Ambassador · 2023 to 2024\n\nIntern Queen × Albertsons SoCal\nI made sponsored Instagram reels that got students downloading the Pavilions and Vons apps."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "I make content people stop scrolling for, then I check the numbers.",
+    "section": "Skills",
+    "text": "Skills\n\nInstagram, Facebook, X, LinkedIn\nCapCut\nCanva\nCopywriting and press materials\nGoogle Analytics (GA4)\nGoogle Ads and Shopping Ads\nShopify\nSalesforce\nR and Quarto\nSQL and BigQuery\nSurvey research\nMicrosoft 365 {.skill-list}"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download PDF LinkedIn"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\n\nCalifornia State Polytechnic University, Pomona\nMay 2027\n\nMaster of Science, Digital Marketing\n\n\n\nCalifornia State University, Long Beach\nMay 2024\n\nBachelor of Arts, Communication Studies"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\n\nFront Desk Coordinator · Keller Williams Irvine\nJune 2025 to Present\n\nIrvine, CA\n\nCreate Instagram and Facebook content that has boosted views and interactions by over 200%\nPrepare promotional material for meetings, trainings, and office events\nMaintain internal calendars, rosters, and communication boards\nServe as first point of contact for visitors, agents, and clients by phone, email, and in person\n\n\n\n\nManagement Analyst Intern · U.S. Department of Agriculture\nJune 2024 to January 2025\n\nWashington, D.C.\n\nSupported reporting and tracking of loans, budgets, and grants across RUS Electric, Telecommunications, and Water & Environmental Programs\nWorked with 20+ electric cooperative Vice Presidents on promotional materials and RSVP lists for several opening events at once\nTook notes, sent recaps, and tracked project status for Administrators at public engagement events\n\n\n\n\nBrand Ambassador / Lead · Intern Queen\nSeptember 2023 to November 2024\n\nLos Angeles, CA\n\nProduced Instagram content for Albertsons SoCal brands to drive student downloads of their rewards apps\nSupported Uber Eats and Postmates events with setup, coordination, and breakdown\n\n\n\n\nStrategic Communications Intern · USAID\nJune 2023 to December 2023\n\nWashington, D.C.\n\nCaptioned and cleared images of the Administrator for public-facing accounts\nWrote, edited, and sent weekly news emails to the full Public Affairs department\nTurned analytics from the Administrator’s X account into clear, engaging content\n\n\n\n\nOffice of Public Affairs Intern · U.S. Securities and Exchange Commission\nOctober 2022 to January 2023\n\nWashington, D.C.\n\nAssisted with design and management of internal employee websites\nDrafted captions and content for Instagram, Twitter, and LinkedIn\n\n\n\n\nCommunications & Community Engagement Intern · U.S. Forest Service\nJune 2022 to August 2022\n\nHelena, MT\n\nDeveloped social media content honoring diversity and inclusion efforts\nCreated public messaging strategies for culturally sensitive forest areas\nProduced web content and promotional materials to attract visitors and volunteers"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\n\nMicrosoft 365\nCanva\nCapCut\nFlickr\nZoom\nSalesforce\nGoogle Analytics\nR and Quarto\nSQL {.skill-list}"
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "H&M Customer Segmentation",
+    "section": "",
+    "text": "Reveal.js · R · Quarto\nA customer segmentation of H&M shoppers, built as a Quarto reveal.js deck. Click into the slides and use the arrow keys, or open it full screen.\n\nOpen full screen"
+  },
+  {
+    "objectID": "seo.html",
+    "href": "seo.html",
+    "title": "SEO Setup",
+    "section": "",
+    "text": "Coming soon"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#section",
+    "href": "slides/hm-segmentation.html#section",
+    "title": "Daisy Hernandez",
+    "section": "",
+    "text": "H&M Customer Segmentation\n\n\nGroup Members: Michelle Diaz · Frank Renn · Daisy Hernandez · Rosarie Maramag · Gigi Brunel"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#problem-definition",
+    "href": "slides/hm-segmentation.html#problem-definition",
+    "title": "Daisy Hernandez",
+    "section": "Problem Definition",
+    "text": "Problem Definition\n\nAudience: H&M marketing, CRM, and merchandising teams.\nProblem: H&M has a large transaction dataset, but raw purchase records do not directly explain which customers are most valuable, how they shop, or when they are most likely to buy.\nProject focus: Use customer segmentation to turn transaction history into actionable marketing insights."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#research-objectives",
+    "href": "slides/hm-segmentation.html#research-objectives",
+    "title": "Daisy Hernandez",
+    "section": "Research Objectives",
+    "text": "Research Objectives\n\n\n\n\n\n\n\n\n\nAO\nAnalytics Objective\nTeam Member\n\n\n\n\nAO1\nCan customer characteristics and previous purchasing behavior predict whether a customer will become a future high spender?\nGigi\n\n\nAO2\nCan spending behavior and age predict customer membership status?\nRosarie\n\n\nAO3\nDoes the sales channel (online vs. store) relate to spending patterns?\nMichelle\n\n\nAO4\nCan historical customer behavior predict a customer’s future RFM value?\nFrank\n\n\nAO5\nCan customer age group and purchase history predict the time between purchases?\nDaisy"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#importance-of-the-topic",
+    "href": "slides/hm-segmentation.html#importance-of-the-topic",
+    "title": "Daisy Hernandez",
+    "section": "Importance of the Topic",
+    "text": "Importance of the Topic\n\nThis project gives H&M a practical way to understand customers using real purchase data.\nThe findings can help the audience:\n\nTarget high-value customers more effectively\nRe-engage inactive or low-frequency customers\nCompare online and store behavior\nTime campaigns based on segment-level purchase patterns\nSupport customer-focused decision making"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#why-this-topic-matters",
+    "href": "slides/hm-segmentation.html#why-this-topic-matters",
+    "title": "Daisy Hernandez",
+    "section": "Why This Topic Matters",
+    "text": "Why This Topic Matters\n\nCustomer segmentation helps H&M move from broad marketing to more targeted decisions.\nInstead of treating all shoppers the same, the team can identify groups such as high-value loyal customers, occasional buyers, inactive customers, and customers with specific timing or channel preferences.\nThis can support better promotions, retention strategies, product recommendations, and campaign timing."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#population",
+    "href": "slides/hm-segmentation.html#population",
+    "title": "Daisy Hernandez",
+    "section": "Population",
+    "text": "Population\n\nThe population represented in this dataset is H&M’s online and in-store customer base, captured through their purchase transaction history.\n\nOver 1.3 million unique customers\nCustomer attributes include age, club membership status, and fashion news subscription preference\nOver 100,000 distinct products (articles), described by category, garment type, color, and department\nTransactions span both online and physical store sales channels"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#sampling-data-collection",
+    "href": "slides/hm-segmentation.html#sampling-data-collection",
+    "title": "Daisy Hernandez",
+    "section": "Sampling / Data Collection",
+    "text": "Sampling / Data Collection\n\nSource: H&M Group, released publicly via a Kaggle competition (Personalized Fashion Recommendations).\nOriginal collection: Real transaction records logged by H&M’s retail systems across online and store sales channels.\nOur approach: Given the full transaction file’s size (over 31 million records), our group is working with a random sample of transactions, joined with the full customer and article metadata, to make analysis feasible while preserving the overall structure of customer behavior."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#data-wrangling",
+    "href": "slides/hm-segmentation.html#data-wrangling",
+    "title": "Daisy Hernandez",
+    "section": "Data Wrangling",
+    "text": "Data Wrangling\n\nFrom Records to Data\n\nRaw data arrives as three separate files: customer metadata, product/article metadata, and transaction records\nGiven the size of the full transaction file (31M+ records), our group works with a random sample of transactions, joined with the full customer and article tables\nFiles are imported into R and inspected for structure, column types, and row counts before any cleaning begins\n\nTidying the Data\n\nCheck each table for missing values (e.g., customer age, price) and decide on an appropriate handling approach (imputation, exclusion, or flagging)\nStandardize categorical variables (e.g., sales channel codes, membership status) to consistent, labeled categories\nRemove or address any duplicate records\n\nTransforming the Data\n\nJoin transaction data with customer and article metadata using customer_id and article_id as keys\nCreate derived variables needed for specific RO’s (e.g., total spend per customer, RFM scores, purchase date components)\nAggregate transaction-level data to the customer level where needed for segmentation analysis"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao1-predicting-high-spending-customers",
+    "href": "slides/hm-segmentation.html#ao1-predicting-high-spending-customers",
+    "title": "Daisy Hernandez",
+    "section": "AO1: Predicting High-Spending Customers",
+    "text": "AO1: Predicting High-Spending Customers\n\nAnalytics Objective:\nCan customer characteristics and previous purchasing behavior predict whether an H&M customer will become a future high spender?\nLead: Gigi Brunel\nMachine Learning Methods\n\nLasso Logistic Regression\nTuned Decision Tree\nRandom Forest\nXGBoost\n\nOutcome:\nHigh Spender · Not High Spender\nBusiness Goal:\nIdentify customers who are more likely to become high spenders so H&M can provide more relevant promotions and recommendations."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao1-data-wrangling-model-setup",
+    "href": "slides/hm-segmentation.html#ao1-data-wrangling-model-setup",
+    "title": "Daisy Hernandez",
+    "section": "AO1: Data Wrangling & Model Setup",
+    "text": "AO1: Data Wrangling & Model Setup\n\nData Wrangling\n\nCombined customer data with transaction history\nUsed pre-July 2020 transactions as predictors\nUsed later transactions to measure future spending\nCreated customer-level purchasing features\nDefined High Spenders using median future spending\nSeparated feature and outcome periods to prevent leakage\n\nPredictors\n\nFashion News status, age, club membership\nPrior transactions and total spending\nAverage price and unique products\nOnline purchase share\nDays since most recent purchase\n\nModel Setup\n\n80% training / 20% testing\nStratified by High Spender status\n10-fold cross-validation"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao1-prediction-model-evaluation",
+    "href": "slides/hm-segmentation.html#ao1-prediction-model-evaluation",
+    "title": "Daisy Hernandez",
+    "section": "AO1: Prediction & Model Evaluation",
+    "text": "AO1: Prediction & Model Evaluation\n\n10-Fold Cross-Validation\n\n\n\nModel\nMean ROC AUC\nStandard Error\n\n\n\n\nXGBoost\n0.622\n0.0027\n\n\nLasso Logistic Regression\n0.620\n0.0024\n\n\nDecision Tree\n0.613\n0.0029\n\n\nRandom Forest\n0.609\n0.0022\n\n\n\nBest Model: XGBoost\nXGBoost achieved the highest ROC AUC, but its advantage over Lasso was only 0.002, which was smaller than one standard error.\nFinding: More model complexity provided only a small improvement over Logistic Regression."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao1-model-interpretation",
+    "href": "slides/hm-segmentation.html#ao1-model-interpretation",
+    "title": "Daisy Hernandez",
+    "section": "AO1: Model Interpretation",
+    "text": "AO1: Model Interpretation\n\nVariable Importance\n\nPrior total spending was the strongest feature\nOnline purchase share and age also contributed\nPurchasing behavior was more informative than demographics\n\nPartial Dependence\n\nHigher prior spending generally increased High-Spender probability\n\nSHAP\n\nUnknown Fashion News status and prior spending had the largest average effects\n“Unknown” represents missing information and should be interpreted carefully"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao1-summary-findings",
+    "href": "slides/hm-segmentation.html#ao1-summary-findings",
+    "title": "Daisy Hernandez",
+    "section": "AO1: Summary Findings",
+    "text": "AO1: Summary Findings\n\nKey Findings\n\nXGBoost: highest CV ROC AUC (0.622)\nLasso: nearly identical performance (0.620)\nPrior total spending: strongest XGBoost feature\nHigher prior spending generally increased High-Spender probability\nPurchasing behavior was more informative than Fashion News status\n\nBusiness Takeaway\n\nFocus on previous purchasing behavior\nPrioritize stronger spenders for personalized marketing\nUse predictions as decision support, not perfect classifications"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao2-predicting-membership-status-from-spending-and-age",
+    "href": "slides/hm-segmentation.html#ao2-predicting-membership-status-from-spending-and-age",
+    "title": "Daisy Hernandez",
+    "section": "AO2: Predicting Membership Status from Spending and Age",
+    "text": "AO2: Predicting Membership Status from Spending and Age\n\nResearch Objective: Can spending behavior and age help explain which customers are more likely to leave the membership program?\nLead: Rosarie Maramag\nML Methods Used: Classification-Focused Methods — Multinomial Logistic Regression (predicting a 3-category outcome: ACTIVE, PRE-CREATE, LEFT CLUB)\nIV’s and DV’s: IV: Total Spending, Purchase Frequency, and Age (Continuous/Numerical)\nDV: Membership Status (Categorical: ACTIVE, PRE-CREATE, LEFT CLUB)"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao2-data-wrangling-visualization",
+    "href": "slides/hm-segmentation.html#ao2-data-wrangling-visualization",
+    "title": "Daisy Hernandez",
+    "section": "AO2: Data Wrangling & Visualization",
+    "text": "AO2: Data Wrangling & Visualization\n\nData wrangling: Linked customer records to transaction history using Customer IDs. Handled missing values in Age (~15,861 missing) and Membership Status (~6,062 missing). Since only 467 of 1.37M customers are LEFT CLUB (~0.03%), a simple random sample would have captured almost none of them — so a stratified sample was used instead: all available LEFT CLUB customers, plus a random sample of PRE-CREATE and ACTIVE customers, to ensure the rare class was represented. Aggregated total spend and purchase frequency per customer.\nFinal sample: 4,333 ACTIVE · 2,214 PRE-CREATE · 323 LEFT CLUB\nData visualization: A stacked bar chart showing the distribution of Membership Status across Age Brackets, and a box plot comparing total spending across membership groups."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao2-model-fitting",
+    "href": "slides/hm-segmentation.html#ao2-model-fitting",
+    "title": "Daisy Hernandez",
+    "section": "AO2: Model Fitting",
+    "text": "AO2: Model Fitting\n\nData splitting: 80/20 train-test split, stratified by membership status to preserve class proportions in both sets.\nRecipe: Predictors (age, total spend, purchase frequency) were normalized (centered and scaled) before modeling.\nModel specification: Multinomial logistic regression (multinom_reg() via the nnet engine), predicting membership status from age, total spend, and purchase frequency.\n\n\nmodel_recipe &lt;- recipe(membership_status ~ age + total_spend + purchase_freq,\n                        data = customer_data) %&gt;%\n  step_normalize(all_numeric_predictors())\n\nmodel_spec &lt;- multinom_reg() %&gt;%\n  set_engine(\"nnet\") %&gt;%\n  set_mode(\"classification\")\n\ndata_split &lt;- initial_split(customer_data, prop = 0.8, strata = membership_status)\ntrain_data &lt;- training(data_split)\ntest_data  &lt;- testing(data_split)\n\nfinal_model &lt;- workflow() %&gt;%\n  add_recipe(model_recipe) %&gt;%\n  add_model(model_spec) %&gt;%\n  fit(data = train_data)"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao2-prediction-and-model-evaluation",
+    "href": "slides/hm-segmentation.html#ao2-prediction-and-model-evaluation",
+    "title": "Daisy Hernandez",
+    "section": "AO2: Prediction and Model Evaluation",
+    "text": "AO2: Prediction and Model Evaluation\n\nThe model was evaluated on the held-out 20% test set.\nAccuracy: 65.5% — the model correctly classified a customer’s membership status about two-thirds of the time.\nKappa: 0.158 — a low-to-moderate score, indicating the model performs only somewhat better than chance once class imbalance is accounted for. This reflects how difficult it genuinely is to predict a rare outcome like leaving the club from just three variables."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao2-interpretation",
+    "href": "slides/hm-segmentation.html#ao2-interpretation",
+    "title": "Daisy Hernandez",
+    "section": "AO2: Interpretation",
+    "text": "AO2: Interpretation\n\nCoefficients show how each variable shifts the odds of a customer’s status relative to ACTIVE members:\n\nPurchase frequency was negatively associated with both PRE-CREATE and LEFT CLUB status — customers who purchase less often are more likely to fall into either non-active group.\nTotal spending was positively associated with LEFT CLUB status — surprisingly, higher total spending did not clearly predict staying active.\nAge had the smallest effect of the three predictors on LEFT CLUB status.\n\nThis suggests how often a customer buys may be a stronger signal of disengagement than how much they’ve spent historically."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao2-summary-findings",
+    "href": "slides/hm-segmentation.html#ao2-summary-findings",
+    "title": "Daisy Hernandez",
+    "section": "AO2: Summary Findings",
+    "text": "AO2: Summary Findings\n\nSpending behavior and age can partially explain membership status, but the relationship is more nuanced than expected. Purchase frequency, not total spend, was the more consistent signal of disengagement — challenging the common assumption that active members are simply defined by how much they spend.\nThe model’s moderate accuracy (65.5%) and low Kappa (0.158) suggest membership status is difficult to predict from these three variables alone, and that behavioral factors beyond spending and age (e.g., recency of last purchase, channel preference) may better explain why customers leave.\nBusiness takeaway: H&M’s retention efforts may benefit more from monitoring purchase frequency trends per customer than from spending thresholds alone."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ro3-sales-channel-and-spending",
+    "href": "slides/hm-segmentation.html#ro3-sales-channel-and-spending",
+    "title": "Daisy Hernandez",
+    "section": "RO3: Sales Channel and Spending",
+    "text": "RO3: Sales Channel and Spending\n\nResearch Objective: Does the sales channel (online vs. store) relate to spending patterns?\nLead: Michelle Diaz\nIV’s and DV’s:\nIV: Sales channel (online vs. store)\nDV: Price / basket size (spend per transaction or per customer)\nPlan for data wrangling:\nJoin transaction-level data with customer and article metadata as needed, confirm sales_channel_id is correctly coded, aggregate price to customer-level spend, and check for missing or invalid values.\nPlan for data visualization:\nBoxplot or violin plot comparing price distribution across channels, and a bar chart comparing average spend per customer by channel."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ro3-sales-channel-and-spending-ml-method",
+    "href": "slides/hm-segmentation.html#ro3-sales-channel-and-spending-ml-method",
+    "title": "Daisy Hernandez",
+    "section": "RO3: Sales Channel and Spending – ML Method",
+    "text": "RO3: Sales Channel and Spending – ML Method\n\nMethod used: Regression tree (CART), with bagged tree and random forest as comparison ensembles\nWhy regression, not classification: DV (price / spend) is continuous, not a category\nWhy a tree-based method: Allows non-linear splits and interactions between channel, product group, age, membership status, and news subscription without assuming a linear relationship"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ro3-model-fitting",
+    "href": "slides/hm-segmentation.html#ro3-model-fitting",
+    "title": "Daisy Hernandez",
+    "section": "RO3: Model Fitting",
+    "text": "RO3: Model Fitting\n\nData: ~75,000 row sample of H&M transactions, joined to customer and article metadata\nSplit: 75% train / 25% test, stratified by price\nRecipe: price ~ sales_channel_id + age + club_member_status + fashion_news_frequency + product_group_name\nModel spec: Decision tree (rpart engine), compared against bagged tree and random forest (ranger engine), evaluated with 10-fold cross-validation\n\n\nhm_split &lt;- initial_split(hm_sample, prop = 0.75, strata = price)\nhm_train &lt;- training(hm_split)\nhm_test  &lt;- testing(hm_split)\n\nhm_recipe &lt;- recipe(price ~ sales_channel_id + age + club_member_status +\n                       fashion_news_frequency + product_group_name,\n                     data = hm_train)\n\ntree_spec &lt;- decision_tree() |&gt;\n  set_engine(\"rpart\") |&gt;\n  set_mode(\"regression\")\n\ntree_fit &lt;- workflow() |&gt;\n  add_recipe(hm_recipe) |&gt;\n  add_model(tree_spec) |&gt;\n  fit(data = hm_train)"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ro3-prediction-and-model-evaluation",
+    "href": "slides/hm-segmentation.html#ro3-prediction-and-model-evaluation",
+    "title": "Daisy Hernandez",
+    "section": "RO3: Prediction and Model Evaluation",
+    "text": "RO3: Prediction and Model Evaluation\n\nTest set performance:\nRMSE = 0.0179 R-squared = 0.0884\nWhat this means: The model explains only about 9% of the variation in price. Channel, age, product group, and membership status together are weak predictors of spend, most of the variation comes from factors not captured in this data.\n\n\ntree_preds &lt;- predict(tree_fit, hm_test) |&gt;\n  bind_cols(hm_test)\n\ntree_preds |&gt;\n  metrics(truth = price, estimate = .pred)"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ro3-interpretation",
+    "href": "slides/hm-segmentation.html#ro3-interpretation",
+    "title": "Daisy Hernandez",
+    "section": "RO3: Interpretation",
+    "text": "RO3: Interpretation\n\nSingle tree: Splits entirely on product_group_name. Sales channel is never chosen as a splitting variable.\nRandom forest variable importance: product_group_name is by far the strongest predictor. sales_channel_id ranks second, well behind product group. age, fashion_news_frequency, and club_member_status contribute very little.\n\n\nrpart.plot(tree_fit$fit$fit$fit)\n\n\nrf_spec &lt;- rand_forest() |&gt;\n  set_engine(\"ranger\", importance = \"impurity\") |&gt;\n  set_mode(\"regression\")\n\nrf_fit &lt;- workflow() |&gt;\n  add_recipe(hm_recipe) |&gt;\n  add_model(rf_spec) |&gt;\n  fit(data = hm_train)\n\nrf_fit |&gt;\n  extract_fit_parsnip() |&gt;\n  vip::vip()"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ro3-summary-findings",
+    "href": "slides/hm-segmentation.html#ro3-summary-findings",
+    "title": "Daisy Hernandez",
+    "section": "RO3: Summary Findings",
+    "text": "RO3: Summary Findings\n\nDoes sales channel relate to spending? Not meaningfully.\nThe regression tree split entirely on product group, never on sales channel. The random forest ranked sales channel second in importance, but far behind product group.\nWhat actually drives spend: What a customer buys (product group) matters far more than where they buy it (online vs. in store).\nCaveat: Overall model performance is weak (R-squared = 0.0884), so even product group alone does not strongly predict price. Spend is likely driven by factors outside this dataset, such as promotions, loyalty behavior, or individual preference."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao4-predicting-future-rfm-value",
+    "href": "slides/hm-segmentation.html#ao4-predicting-future-rfm-value",
+    "title": "Daisy Hernandez",
+    "section": "AO4: Predicting Future RFM Value",
+    "text": "AO4: Predicting Future RFM Value\n\nResearch Objective:\nCan historical customer behavior predict a customer’s future RFM value?\nLead: Frank Renn\nMachine Learning Methods\n\nClassification Tree\nBagged Trees\nRandom Forest\nBoosted Tree\n\nOutcome:\nInactive · Low Value · Mid Value · High Value\nBusiness Goal:\nIdentify customers for retention, growth, and reactivation campaigns."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao4-data-wrangling-visualization",
+    "href": "slides/hm-segmentation.html#ao4-data-wrangling-visualization",
+    "title": "Daisy Hernandez",
+    "section": "AO4: Data Wrangling & Visualization",
+    "text": "AO4: Data Wrangling & Visualization\n\nData Wrangling\n\nAggregated transactions to the customer level\nCreated historical Recency, Frequency, and Monetary measures\nAdded average price, number of items, online share, active months, and purchase span\nJoined age, membership status, and fashion-news variables\nUsed future purchasing behavior to create the target RFM class\n\nTime Periods\nHistorical Features: Jun 2019 – May 2020\nFuture Outcome: Jun 2020 onward\nVisualization Finding\nFrequency and monetary behavior showed substantial overlap across future RFM groups, indicating that the four customer classes would not be perfectly separable."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao4-model-fitting",
+    "href": "slides/hm-segmentation.html#ao4-model-fitting",
+    "title": "Daisy Hernandez",
+    "section": "AO4: Model Fitting",
+    "text": "AO4: Model Fitting\n\nData Splitting\n\n80% training / 20% testing\nStratified by future RFM class\nUp to 1,500 customers per class\nApproximately balanced four-class sample\n\nRecipe Creation\n\nMedian imputation for missing numeric predictors\nUnknown and new categorical levels handled\nZero-variance predictors removed\nOne-hot encoding applied for XGBoost\n\nModel Specification\n\n\n\nModel\nApproach\n\n\n\n\nClassification Tree\nSingle interpretable tree\n\n\nBagged Trees\nMultiple bootstrap trees\n\n\nRandom Forest\nBagging + random predictor selection\n\n\nBoosted Tree\nSequential error-correcting trees\n\n\n\nValidation: 10-fold stratified cross-validation"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao4-prediction-model-evaluation",
+    "href": "slides/hm-segmentation.html#ao4-prediction-model-evaluation",
+    "title": "Daisy Hernandez",
+    "section": "AO4: Prediction & Model Evaluation",
+    "text": "AO4: Prediction & Model Evaluation\n\nClassification Tree — Test Set\n\n\n\nMetric\nResult\n\n\n\n\nAccuracy\n41.1%\n\n\nMacro Sensitivity\n41.1%\n\n\nMacro Specificity\n80.4%\n\n\nMulticlass ROC AUC\n0.673\n\n\n\nWith four balanced classes, random guessing would produce approximately 25% accuracy.\nCross-Validated Model Comparison\n\n\n\nModel\nResult\n\n\n\n\nBoosted Tree\n42.4% Accuracy / 0.695 AUC\n\n\nClassification Tree\n41.7% Accuracy / 0.674 AUC\n\n\nRandom Forest\n0.687 AUC\n\n\nBagged Trees\nEvaluated on same CV folds\n\n\n\nBest Model: Boosted Tree"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao4-interpretation",
+    "href": "slides/hm-segmentation.html#ao4-interpretation",
+    "title": "Daisy Hernandez",
+    "section": "AO4: Interpretation",
+    "text": "AO4: Interpretation\n\nRecall by Customer Segment\n\n\n\nSegment\nRecall\n\n\n\n\nInactive\n62.7%\n\n\nHigh Value\n52.0%\n\n\nLow Value\n27.7%\n\n\nMid Value\n22.0%\n\n\n\nInterpretation\n\nInactive customers were easiest to identify\nHigh Value customers were also predicted relatively well\nMid and Low Value customers had more overlapping historical behavior\nExtreme customer groups were easier to distinguish than middle-value groups\nRandom Forest permutation importance was used to identify influential predictors\nHistorical purchasing behavior provided stronger predictive information than profile variables alone"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao4-tree-complexity-pruning",
+    "href": "slides/hm-segmentation.html#ao4-tree-complexity-pruning",
+    "title": "Daisy Hernandez",
+    "section": "AO4: Tree Complexity & Pruning",
+    "text": "AO4: Tree Complexity & Pruning\n\nOverfitted Tree\nCost Complexity: cp = 0.0001\n\n\n\nMetric\nResult\n\n\n\n\nTraining AUC\n1.00\n\n\nTesting AUC\n~0.55\n\n\n\nThe large gap shows severe overfitting.\nBest Pruning Level\nCost Complexity: cp ≈ 0.001\n\nTesting AUC: ~0.68\nFinal tree: 55 leaf nodes\n\nFinding:\nModerate pruning improved generalization by reducing unnecessary model complexity."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao4-summary-findings",
+    "href": "slides/hm-segmentation.html#ao4-summary-findings",
+    "title": "Daisy Hernandez",
+    "section": "AO4: Summary Findings",
+    "text": "AO4: Summary Findings\n\nKey Findings\n\nHistorical customer behavior provided a moderate signal of future RFM value\nClassification Tree achieved 41.1% test accuracy / 0.673 AUC\nBoosted Tree performed best with 42.4% CV accuracy / 0.695 AUC\nInactive customers had the highest recall at 62.7%\nHigh Value customers achieved 52.0% recall\nMid Value customers were hardest to identify at 22.0% recall\nModerate pruning reduced overfitting and improved generalization\n\nBusiness Takeaway\nHigh Value → Loyalty & retention\nMid / Low Value → Engagement & growth\nInactive → Reactivation & win-back\nPredicted RFM value can help H&M prioritize customer targeting, but the model should be used as a decision-support tool rather than a perfect classification system."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ro5-purchase-timing-patterns-across-segments",
+    "href": "slides/hm-segmentation.html#ro5-purchase-timing-patterns-across-segments",
+    "title": "Daisy Hernandez",
+    "section": "RO5: Purchase Timing Patterns Across Segments",
+    "text": "RO5: Purchase Timing Patterns Across Segments\n\nResearch Objective: Do purchase timing patterns differ across customer segments?\nLead: Daisy Hernandez\nIV’s and DV’s:\nIV: Customer segment (e.g., RFM group or demographic segment)\nDV: Purchase timing (day of week, month/season, time between purchases)\nPlan for data wrangling:\nExtract date components (day of week, month, season) from transaction timestamps, join transactions with customer segment labels, and aggregate purchase counts and average time-between-purchases by segment and time period.\nPlan for data visualization:\nA heatmap of purchase frequency by day of week and segment, and a line chart showing purchase volume trends over time (by month/season) across customer segments."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao5-purchase-timing-ml-method",
+    "href": "slides/hm-segmentation.html#ao5-purchase-timing-ml-method",
+    "title": "Daisy Hernandez",
+    "section": "AO5: Purchase Timing – ML Method",
+    "text": "AO5: Purchase Timing – ML Method\n\nMethod used: Regression tree (rpart), with random forest (ranger) as a comparison ensemble\nWhy regression, not classification: DV (average days between purchases) is continuous, not a category\nWhy this approach:\n\nCompares a simple, interpretable single tree against an ensemble method\nTests whether purchase count and age group can predict timing patterns"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao5-data-wrangling-visualization",
+    "href": "slides/hm-segmentation.html#ao5-data-wrangling-visualization",
+    "title": "Daisy Hernandez",
+    "section": "AO5: Data Wrangling & Visualization",
+    "text": "AO5: Data Wrangling & Visualization\n\nData: A 75,000-row sample of H&M transactions, joined with customer metadata\nWrangling steps:\n\nCalculated the time gap between each customer’s consecutive purchases\nAggregated to average days between purchases per customer\nFiltered to customers with more than one purchase\nJoined with age group segments (Under 25, 25-39, 40-59, 60+)\n\nVisualization finding: A heatmap of purchase frequency by day of week and age group shows the 60+ age group purchasing noticeably more often than other segments, fairly consistently across all days of the week."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao5-model-fitting",
+    "href": "slides/hm-segmentation.html#ao5-model-fitting",
+    "title": "Daisy Hernandez",
+    "section": "AO5: Model Fitting",
+    "text": "AO5: Model Fitting\n\nData splitting: 75% train / 25% test, stratified by average days between purchases\nRecipe: avg_days_between_purchases ~ age_group + n_purchases\nModel spec:\n\nDecision tree (rpart engine)\nCompared against random forest (ranger engine)"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao5-prediction-and-model-evaluation",
+    "href": "slides/hm-segmentation.html#ao5-prediction-and-model-evaluation",
+    "title": "Daisy Hernandez",
+    "section": "AO5: Prediction and Model Evaluation",
+    "text": "AO5: Prediction and Model Evaluation\n\nRandom forest test set performance:\n\nRMSE = 167\nR-squared = 0.0135\nMAE = 136\n\nWhat this means: The model explains only about 1.3% of the variation in average time between purchases, most of the variation comes from factors not captured in this data."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao5-interpretation",
+    "href": "slides/hm-segmentation.html#ao5-interpretation",
+    "title": "Daisy Hernandez",
+    "section": "AO5: Interpretation",
+    "text": "AO5: Interpretation\n\nPurchase count (n_purchases): Overwhelmingly the strongest predictor, roughly 25 to 30 times higher importance than any age group category\nAge group: Contributed very little across all four brackets, similarly low importance throughout\nTakeaway: How often a customer has purchased matters far more than their age when predicting time between purchases"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#ao5-summary-findings",
+    "href": "slides/hm-segmentation.html#ao5-summary-findings",
+    "title": "Daisy Hernandez",
+    "section": "AO5: Summary Findings",
+    "text": "AO5: Summary Findings\n\nDo purchase timing patterns differ across customer segments? Not by age, meaningfully.\n\nRandom forest explained only 1.3% of the variation in time between purchases\nPurchase count dominated the model\nAge group added almost nothing\n\nBusiness takeaway: H&M’s timing-based campaigns are better targeted using a customer’s purchase history rather than their age bracket. Age alone is not a useful segment for timing predictions."
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#conclusion",
+    "href": "slides/hm-segmentation.html#conclusion",
+    "title": "Daisy Hernandez",
+    "section": "Conclusion",
+    "text": "Conclusion\n\nKey Findings\n\nCustomer behavior was generally more informative than demographics\nPrior spending was the strongest signal for predicting future high spenders\nPurchase frequency was more useful than total spending for identifying membership disengagement\nProduct group mattered more than sales channel when explaining spending\nRFM models identified Inactive and High Value customers better than middle-value groups\nPurchase count was far more useful than age for predicting purchase timing\n\nRecommendations for H&M\n\nPrioritize purchase history, frequency, and customer value when targeting campaigns\nUse different strategies for High Value, Mid/Low Value, and Inactive customers\nUse model predictions as decision-support tools, not exact customer classifications\n\nLimitations & Future Research\n\nSeveral models showed only moderate or weak predictive performance\nImportant factors such as promotions, preferences, loyalty behavior, and campaign response were not fully captured\nFuture models should incorporate richer behavioral features and additional customer interactions"
+  },
+  {
+    "objectID": "slides/hm-segmentation.html#appendix",
+    "href": "slides/hm-segmentation.html#appendix",
+    "title": "Daisy Hernandez",
+    "section": "Appendix",
+    "text": "Appendix\n\nProject Resources\nGitHub Repository\nView Group Project Repository\nPresentation Slides\nGithub Pages\nDeployed Machine Learning Model\nH&M High-Spender Predictor — Gigi Brunel\nOpen Interactive XGBoost Prediction Dashboard\nPurpose: Enter different customer characteristics to estimate the probability that an H&M customer will become a future high spender.\nMembership Status Predictor — Rosarie Maramag\nOpen Interactive Membership Status Prediction Dashboard\nPurpose: Enter a customer’s age, total spending, and purchase frequency to see the predicted membership status (Active, Pre-Create, or Left Club) and the model’s confidence in each outcome.\nH&M RFM Customer Value Predictor — Frank Renn\nOpen Future Customer Value Predictor\nPurpose: Enter a customer’s recency, frequency, monetary, to predict the value of customers."
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "Content · E-commerce · Paid Search · Campaign Planning\nThis is the hands-on side of my work: content I’ve filmed and edited, a store I built and set up for tracking, and campaign plans written for a real client."
+  },
+  {
+    "objectID": "digital-marketing.html#sponsored-content",
+    "href": "digital-marketing.html#sponsored-content",
+    "title": "Digital Marketing",
+    "section": "Sponsored Content",
+    "text": "Sponsored Content\nTwo paid reels I made as an Intern Queen brand ambassador for Albertsons Companies’ Southern California stores. Both got college students to download the store app and use its student discounts. I filmed and edited them in CapCut.\n\n\nSponsored · Albertsons SoCal · Pavilions\n\nStudent Savings with the Pavilions App\nA quick, student-focused reel showing how to download the Pavilions app and unlock student deals. I built it around a relatable college budget hook so it felt like a tip from a friend, not an ad.\nWatch on Instagram →\n\n\n\nSponsored · Albertsons SoCal · Vons\n\nStudent Discounts, One Download Away\nA second reel in the same campaign, pushing Vons app downloads with a fast walkthrough of where students find the discounts and a clear call to action at the end.\nWatch on Instagram →"
+  },
+  {
+    "objectID": "digital-marketing.html#e-commerce",
+    "href": "digital-marketing.html#e-commerce",
+    "title": "Digital Marketing",
+    "section": "E-commerce",
+    "text": "E-commerce\n\n\nShopify · GA4\n\nCPP Farm Store on Shopify\nI rebuilt Cal Poly Pomona’s Farm Store as a working Shopify storefront. It has a curated product catalog, collections and navigation, store policies and trust signals, and a GA4 connection so the customer journey can be measured from homepage to checkout.\n\nVisit the store Read the build report"
+  },
+  {
+    "objectID": "digital-marketing.html#paid-search-and-shopping",
+    "href": "digital-marketing.html#paid-search-and-shopping",
+    "title": "Digital Marketing",
+    "section": "Paid Search and Shopping",
+    "text": "Paid Search and Shopping\n\n\nCertification · Google Skillshop\n\nGoogle Shopping Ads Certified\nI passed Google’s Shopping Ads certification, covering product feeds, Shopping campaign types, and Performance Max. I then applied it to an omnichannel plan for the CPP Farm Store, choosing which products to push, the campaign type, and the KPIs to watch.\n\n\n\nGoogle Merchant Center\n\nConnecting Shopify to Google\nI linked the Farm Store’s Shopify catalog to Google Merchant Center through the Google & YouTube sales channel. I documented each step and every barrier along the way, which is the same setup a small retailer goes through before running Shopping ads."
+  },
+  {
+    "objectID": "digital-marketing.html#campaign-planning",
+    "href": "digital-marketing.html#campaign-planning",
+    "title": "Digital Marketing",
+    "section": "Campaign Planning",
+    "text": "Campaign Planning\n\n\nGroup Project · Creative Brief\n\nCPP Farm Store Campaign Plan\nA six-person campaign plan and creative brief for the Farm Store. I wrote the key message and the tone and style direction that the banner and Instagram creative were built from."
+  }
+]

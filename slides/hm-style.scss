@@ -1,0 +1,656 @@
+/*-- scss:defaults --*/
+$body-bg: #f4efe7;
+$body-color: #111111;
+$link-color: #b5121b;
+$presentation-heading-color: #111111;
+$presentation-heading-font-weight: 800;
+$presentation-heading-letter-spacing: -0.04em;
+$presentation-heading-text-transform: none;
+$presentation-font-size-root: 36px;
+$presentation-line-height: 1.35;
+
+/*-- scss:rules --*/
+
+:root {
+  --hm-red: #b5121b;
+  --hm-deep-red: #72000b;
+  --hm-black: #111111;
+  --hm-charcoal: #2d2d2d;
+  --hm-cream: #fffaf0;
+  --hm-warm-bg: #f4efe7;
+  --hm-beige: #d8c9b8;
+  --hm-gray: #6f6860;
+}
+
+/* General slide styling */
+.reveal {
+  background: var(--hm-warm-bg);
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: var(--hm-black);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-transform: none;
+}
+
+.reveal h2 {
+  font-size: 2.05em;
+  line-height: 1.05;
+}
+
+.reveal p,
+.reveal li {
+  color: var(--hm-charcoal);
+  font-size: 0.95em;
+  line-height: 1.35;
+}
+
+.reveal strong {
+  color: var(--hm-black);
+  font-weight: 800;
+}
+
+.reveal em {
+  color: var(--hm-red);
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* Center regular slides */
+.reveal .slides section:not(.cover-slide) {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.reveal .slides section:not(.cover-slide) h2 {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.reveal .slides section:not(.cover-slide) .content-panel {
+  margin: 0 auto;
+}
+
+/* Slide numbers */
+.reveal .slide-number {
+  color: var(--hm-red);
+  font-weight: 700;
+  font-size: 0.58em;
+}
+
+/* Menu icon */
+.reveal .slide-menu-button a {
+  color: var(--hm-red);
+}
+
+/* Main content panel */
+.reveal .content-panel {
+  width: 78vw;
+  max-width: 1240px;
+  background: rgba(255, 250, 240, 0.95);
+  border: 1px solid rgba(181, 18, 27, 0.14);
+  border-radius: 30px;
+  padding: 46px 58px;
+  box-shadow: 0 24px 60px rgba(17, 17, 17, 0.13);
+}
+
+.reveal .content-panel p,
+.reveal .content-panel li {
+  font-size: 0.95em;
+  line-height: 1.35;
+}
+
+.reveal .content-panel p {
+  margin-bottom: 0.55em;
+}
+
+.reveal .content-panel ul {
+  margin-top: 0.45em;
+}
+
+.reveal .content-panel li {
+  margin-bottom: 0.32em;
+}
+
+/* Optional smaller content panel sizes */
+.reveal .content-panel.panel-small p,
+.reveal .content-panel.panel-small li {
+  font-size: 0.84em;
+  line-height: 1.32;
+}
+
+.reveal .content-panel.panel-xs p,
+.reveal .content-panel.panel-xs li {
+  font-size: 0.6em;
+  line-height: 1.28;
+}
+
+.reveal .content-panel.panel-compact {
+  padding: 36px 48px;
+}
+
+.reveal .content-panel.panel-compact p,
+.reveal .content-panel.panel-compact li {
+  margin-bottom: 0.22em;
+}
+
+/* Cover slide */
+.reveal .slides section.cover-slide {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.reveal .cover-slide .cover-panel {
+  width: 72vw;
+  max-width: 1220px;
+  min-height: 62vh;
+  margin: 0 auto;
+  padding: 76px 90px;
+  border-radius: 38px;
+  background: rgba(255, 250, 240, 0.96);
+  box-shadow: 0 28px 70px rgba(25, 25, 25, 0.16);
+  border: 1px solid rgba(181, 18, 27, 0.16);
+}
+
+.reveal .cover-slide .hm-cover-logo {
+  width: 190px;
+  margin: 0 auto 50px auto;
+  display: block;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.reveal .cover-slide .cover-title {
+  color: var(--hm-black);
+  font-size: 3.45em;
+  line-height: 1.05;
+  font-weight: 900;
+  letter-spacing: -0.075em;
+  max-width: 1050px;
+  margin: 0 auto 54px auto;
+  text-align: center;
+}
+
+.reveal .cover-slide .cover-members {
+  display: inline-block;
+  max-width: 980px;
+  padding: 22px 38px;
+  border-radius: 24px;
+  background: rgba(255, 250, 240, 0.92);
+  border: 2px solid rgba(181, 18, 27, 0.34);
+  color: var(--hm-black);
+  font-size: 0.62em;
+  line-height: 1.38;
+  font-weight: 700;
+  box-shadow: 0 12px 28px rgba(17, 17, 17, 0.08);
+  text-align: center;
+}
+
+.reveal .cover-slide .cover-members strong {
+  color: var(--hm-red);
+  font-weight: 900;
+}
+
+/* Problem slide */
+.reveal .problem-slide .content-panel {
+  max-width: 1240px;
+}
+
+.reveal .problem-slide strong {
+  color: var(--hm-red);
+}
+
+/* Research Objectives table */
+.reveal table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.68em;
+  overflow: hidden;
+  border-radius: 22px;
+  box-shadow: 0 16px 40px rgba(17, 17, 17, 0.1);
+}
+
+.reveal table thead th {
+  background: var(--hm-black);
+  color: var(--hm-cream);
+  font-weight: 800;
+  padding: 18px 22px;
+  border: none;
+}
+
+.reveal table tbody td {
+  background: rgba(255, 250, 240, 0.96);
+  color: var(--hm-charcoal);
+  padding: 17px 22px;
+  border-bottom: 1px solid rgba(216, 201, 184, 0.75);
+  border-left: none;
+  border-right: none;
+  vertical-align: middle;
+}
+
+.reveal table tbody tr:nth-child(even) td {
+  background: rgba(236, 226, 213, 0.72);
+}
+
+.reveal table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.reveal table tbody td:first-child {
+  color: var(--hm-red);
+  font-weight: 800;
+  width: 18%;
+}
+
+.reveal table tbody td:nth-child(2) {
+  width: 50%;
+}
+
+.reveal table tbody td:nth-child(3) {
+  width: 24%;
+}
+
+/* Table slide layout */
+.reveal section:has(table) .content-panel {
+  width: 82vw;
+  max-width: 1320px;
+  padding: 42px 54px;
+}
+
+.reveal section:has(table) h2 {
+  margin-bottom: 4px;
+}
+
+/* Importance slides */
+.reveal .importance-slide .content-panel {
+  max-width: 1240px;
+}
+
+.reveal .importance-slide ul {
+  list-style: none;
+  margin-left: 0;
+}
+
+.reveal .importance-slide li {
+  position: relative;
+  padding-left: 42px;
+  margin-bottom: 0.42em;
+}
+
+.reveal .importance-slide li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.42em;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--hm-red);
+  box-shadow: 0 0 0 6px rgba(181, 18, 27, 0.12);
+}
+
+/* RO / machine learning slide */
+.reveal .ro-slide .content-panel {
+  max-width: 1240px;
+}
+
+.reveal .ml-tag {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--hm-black);
+  color: var(--hm-cream);
+  font-size: 0.68em;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.reveal .ml-tag strong {
+  color: var(--hm-cream);
+}
+
+/* Smaller slide option */
+.reveal .smaller p,
+.reveal .smaller li {
+  font-size: 0.82em;
+}
+
+.reveal .smaller table {
+  font-size: 0.58em;
+}
+
+/* Images */
+.reveal img {
+  border-radius: 22px;
+  box-shadow: 0 18px 45px rgba(17, 17, 17, 0.16);
+}
+
+.reveal .hm-cover-logo {
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* Accent divider */
+.reveal .accent-line {
+  width: 150px;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--hm-red), var(--hm-deep-red));
+  margin: 18px auto 32px auto;
+}
+
+/* Footer */
+.reveal .footer {
+  color: var(--hm-gray);
+  font-size: 0.5em;
+}
+
+/* Mobile / smaller screen adjustment */
+@media screen and (max-width: 1000px) {
+  .reveal .cover-slide .cover-panel {
+    width: 84vw;
+    padding: 56px 58px;
+  }
+
+  .reveal .cover-slide .cover-title {
+    font-size: 2.55em;
+  }
+
+  .reveal .cover-slide .hm-cover-logo {
+    width: 150px;
+  }
+
+  .reveal .cover-slide .cover-members {
+    font-size: 0.52em;
+  }
+
+  .reveal .content-panel {
+    width: 84vw;
+    padding: 38px 42px;
+  }
+
+  .reveal table {
+    font-size: 0.55em;
+  }
+}
+
+/* =========================================================
+   Dense slides
+   Use for slides with tables + bullets + multiple results.
+   Example:
+   ## AO4: Interpretation {.importance-slide .dense-slide}
+   ========================================================= */
+
+.reveal .slides section.dense-slide {
+  gap: 12px;
+  justify-content: center;
+}
+
+.reveal .slides section.dense-slide h2 {
+  width: 100%;
+  max-width: 1380px;
+  font-size: 1.55em;
+  line-height: 1;
+  margin: 0 auto 4px auto;
+  text-align: center;
+}
+
+.reveal section.dense-slide .content-panel {
+  width: 86vw;
+  max-width: 1380px;
+  padding: 24px 34px;
+  border-radius: 24px;
+}
+
+.reveal section.dense-slide .content-panel p,
+.reveal section.dense-slide .content-panel li {
+  font-size: 0.68em;
+  line-height: 1.18;
+}
+
+.reveal section.dense-slide .content-panel p {
+  margin-top: 0.15em;
+  margin-bottom: 0.28em;
+}
+
+.reveal section.dense-slide .content-panel ul,
+.reveal section.dense-slide .content-panel ol {
+  margin-top: 0.24em;
+  margin-bottom: 0.24em;
+}
+
+.reveal section.dense-slide .content-panel li {
+  margin-bottom: 0.18em;
+}
+
+.reveal section.dense-slide h3 {
+  font-size: 0.9em;
+  line-height: 1.05;
+  margin-top: 0.25em;
+  margin-bottom: 0.3em;
+}
+
+/* Dense slide tables */
+.reveal section.dense-slide table {
+  width: 100%;
+  font-size: 0.52em;
+  margin-top: 8px;
+  margin-bottom: 10px;
+  border-radius: 18px;
+}
+
+.reveal section.dense-slide table thead th {
+  padding: 10px 14px;
+}
+
+.reveal section.dense-slide table tbody td {
+  padding: 9px 14px;
+}
+
+/* Override the global table-panel sizing */
+.reveal section.dense-slide:has(table) .content-panel {
+  width: 86vw;
+  max-width: 1380px;
+  padding: 24px 34px;
+}
+
+.reveal section.dense-slide:has(table) h2 {
+  margin-bottom: 0;
+}
+
+/* Smaller bullet dots on dense importance slides */
+.reveal section.dense-slide.importance-slide li {
+  padding-left: 30px;
+}
+
+.reveal section.dense-slide.importance-slide li::before {
+  width: 12px;
+  height: 12px;
+  top: 0.35em;
+  box-shadow: 0 0 0 4px rgba(181, 18, 27, 0.12);
+}
+
+/* Dense slides with panel-xs: extra compact when absolutely needed */
+.reveal section.dense-slide .content-panel.panel-xs p,
+.reveal section.dense-slide .content-panel.panel-xs li {
+  font-size: 0.58em;
+  line-height: 1.16;
+}
+
+.reveal section.dense-slide .content-panel.panel-xs table {
+  font-size: 0.48em;
+}
+
+/* Dense slides with images */
+.reveal section.dense-slide img {
+  max-height: 430px;
+  object-fit: contain;
+  margin: 6px auto;
+}
+
+/* Dense slide responsive adjustment */
+@media screen and (max-width: 1000px) {
+  .reveal .slides section.dense-slide h2 {
+    font-size: 1.35em;
+  }
+
+  .reveal section.dense-slide .content-panel {
+    width: 88vw;
+    padding: 20px 26px;
+  }
+
+  .reveal section.dense-slide .content-panel p,
+  .reveal section.dense-slide .content-panel li {
+    font-size: 0.62em;
+  }
+
+  .reveal section.dense-slide table {
+    font-size: 0.48em;
+  }
+}
+
+/* =========================================================
+   Ultra-dense slides
+   Use for slides with several headings + bullets + tables.
+   Example:
+   ## AO4: Model Fitting {.importance-slide .ultra-dense}
+   ========================================================= */
+
+.reveal .slides section.ultra-dense {
+  gap: 5px;
+  justify-content: center;
+}
+
+.reveal .slides section.ultra-dense h2 {
+  width: 100%;
+  max-width: 1420px;
+  font-size: 1.32em;
+  line-height: 1;
+  margin: 0 auto 2px auto;
+  text-align: center;
+}
+
+.reveal section.ultra-dense .content-panel {
+  width: 88vw;
+  max-width: 1420px;
+  padding: 16px 26px;
+  border-radius: 20px;
+}
+
+.reveal section.ultra-dense .content-panel p,
+.reveal section.ultra-dense .content-panel li {
+  font-size: 0.58em;
+  line-height: 1.10;
+}
+
+.reveal section.ultra-dense .content-panel p {
+  margin-top: 0.08em;
+  margin-bottom: 0.15em;
+}
+
+.reveal section.ultra-dense .content-panel ul,
+.reveal section.ultra-dense .content-panel ol {
+  margin-top: 0.12em;
+  margin-bottom: 0.12em;
+}
+
+.reveal section.ultra-dense .content-panel li {
+  margin-bottom: 0.10em;
+}
+
+.reveal section.ultra-dense h3 {
+  font-size: 0.76em;
+  line-height: 1;
+  margin-top: 0.18em;
+  margin-bottom: 0.15em;
+}
+
+/* Ultra-dense tables */
+.reveal section.ultra-dense table {
+  width: 100%;
+  font-size: 0.44em;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  border-radius: 14px;
+}
+
+.reveal section.ultra-dense table thead th {
+  padding: 7px 11px;
+}
+
+.reveal section.ultra-dense table tbody td {
+  padding: 6px 11px;
+}
+
+/* Override global table-panel settings */
+.reveal section.ultra-dense:has(table) .content-panel {
+  width: 88vw;
+  max-width: 1420px;
+  padding: 16px 26px;
+}
+
+.reveal section.ultra-dense:has(table) h2 {
+  margin-bottom: 0;
+}
+
+/* Smaller H&M bullets */
+.reveal section.ultra-dense.importance-slide li {
+  padding-left: 24px;
+}
+
+.reveal section.ultra-dense.importance-slide li::before {
+  width: 9px;
+  height: 9px;
+  top: 0.30em;
+  box-shadow: 0 0 0 3px rgba(181, 18, 27, 0.12);
+}
+
+/* Extra compact strong labels */
+.reveal section.ultra-dense .content-panel strong {
+  font-weight: 800;
+}
+
+/* Ultra-dense images */
+.reveal section.ultra-dense img {
+  max-height: 360px;
+  object-fit: contain;
+  margin: 4px auto;
+}
+
+/* Ultra-dense responsive adjustment */
+@media screen and (max-width: 1000px) {
+  .reveal .slides section.ultra-dense h2 {
+    font-size: 1.18em;
+  }
+
+  .reveal section.ultra-dense .content-panel {
+    width: 90vw;
+    padding: 14px 20px;
+  }
+
+  .reveal section.ultra-dense .content-panel p,
+  .reveal section.ultra-dense .content-panel li {
+    font-size: 0.54em;
+  }
+
+  .reveal section.ultra-dense table {
+    font-size: 0.41em;
+  }
+}

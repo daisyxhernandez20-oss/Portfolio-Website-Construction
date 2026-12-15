@@ -1,0 +1,20 @@
+---
+title: "H&M Customer Segmentation"
+pagetitle: "H&M Customer Segmentation Deck | Daisy Hernandez"
+description: "Reveal.js presentation segmenting H&M customers with R, built in Quarto with a custom theme."
+page-layout: full
+---
+
+[Reveal.js · R · Quarto]{.eyebrow}
+
+A customer segmentation of H&M shoppers, built as a Quarto reveal.js deck. Click into the slides and use the arrow keys, or open it full screen.
+
+::: {.btn-row}
+[Open full screen](slides/hm-segmentation.html){.btn-solid}
+:::
+
+```{=html}
+<div class="deck-frame">
+  <iframe src="slides/hm-segmentation.html" title="H&M customer segmentation slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

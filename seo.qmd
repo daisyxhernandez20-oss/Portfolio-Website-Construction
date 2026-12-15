@@ -1,0 +1,7 @@
+---
+title: "SEO Setup"
+pagetitle: "SEO Setup | Daisy Hernandez"
+description: "How this portfolio site is set up for search engines: metadata, Open Graph, sitemap, and alt text."
+---
+
+[Coming soon]{.eyebrow}

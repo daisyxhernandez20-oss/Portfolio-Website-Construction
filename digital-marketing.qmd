@@ -1,0 +1,78 @@
+---
+title: "Digital Marketing"
+pagetitle: "Digital Marketing | Daisy Hernandez"
+description: "Digital marketing work by Daisy Hernandez: Albertsons SoCal sponsored reels for Pavilions and Vons, a Shopify store for the CPP Farm Store, Google Shopping Ads certification, and campaign planning."
+---
+
+[Content · E-commerce · Paid Search · Campaign Planning]{.eyebrow}
+
+This is the hands-on side of my work: content I've filmed and edited, a store I built and set up for tracking, and campaign plans written for a real client.
+
+## Sponsored Content
+
+Two paid reels I made as an Intern Queen brand ambassador for Albertsons Companies' Southern California stores. Both got college students to download the store app and use its student discounts. I filmed and edited them in CapCut.
+
+::: {.card-grid}
+::: {.work-card}
+[Sponsored · Albertsons SoCal · Pavilions]{.tag}
+
+### Student Savings with the Pavilions App
+A quick, student-focused reel showing how to download the Pavilions app and unlock student deals. I built it around a relatable college budget hook so it felt like a tip from a friend, not an ad.
+
+[Watch on Instagram →](https://www.instagram.com/reel/Cy1Fcgjxw3I/)
+:::
+
+::: {.work-card}
+[Sponsored · Albertsons SoCal · Vons]{.tag}
+
+### Student Discounts, One Download Away
+A second reel in the same campaign, pushing Vons app downloads with a fast walkthrough of where students find the discounts and a clear call to action at the end.
+
+[Watch on Instagram →](https://www.instagram.com/reel/CzrMes2rfWS/)
+:::
+:::
+
+## E-commerce
+
+::: {.card-grid}
+::: {.work-card}
+[Shopify · GA4]{.tag}
+
+### CPP Farm Store on Shopify
+I rebuilt Cal Poly Pomona's Farm Store as a working Shopify storefront. It has a curated product catalog, collections and navigation, store policies and trust signals, and a GA4 connection so the customer journey can be measured from homepage to checkout.
+
+::: {.btn-row}
+[Visit the store](https://cpp-farm-store.myshopify.com/){.btn-solid}
+[Read the build report](https://daisyxhernandez20-oss.github.io/ITP-W11-Shopify-Store/assignment9.html){.btn-line}
+:::
+:::
+:::
+
+## Paid Search and Shopping
+
+::: {.card-grid}
+::: {.work-card}
+[Certification · Google Skillshop]{.tag}
+
+### Google Shopping Ads Certified
+I passed Google's Shopping Ads certification, covering product feeds, Shopping campaign types, and Performance Max. I then applied it to an omnichannel plan for the CPP Farm Store, choosing which products to push, the campaign type, and the KPIs to watch.
+:::
+
+::: {.work-card}
+[Google Merchant Center]{.tag}
+
+### Connecting Shopify to Google
+I linked the Farm Store's Shopify catalog to Google Merchant Center through the Google & YouTube sales channel. I documented each step and every barrier along the way, which is the same setup a small retailer goes through before running Shopping ads.
+:::
+:::
+
+## Campaign Planning
+
+::: {.card-grid}
+::: {.work-card}
+[Group Project · Creative Brief]{.tag}
+
+### CPP Farm Store Campaign Plan
+A six-person campaign plan and creative brief for the Farm Store. I wrote the key message and the tone and style direction that the banner and Instagram creative were built from.
+:::
+:::

@@ -1,0 +1,87 @@
+---
+title: "Marketing Analytics"
+pagetitle: "Marketing Analytics | Daisy Hernandez"
+description: "Marketing analytics projects by Daisy Hernandez: H&M customer segmentation, purchase timing models, survey reliability and factor analysis, SQL and BigQuery, and nonprofit donor journey analytics."
+---
+
+[R · SQL · Quarto · Machine Learning · Survey Research]{.eyebrow}
+
+Good content starts with knowing who you're talking to. These projects are where I practice that: segmenting customers, modeling behavior, testing whether a survey actually measures what it claims, and pulling data with SQL. Everything is built in R and Quarto and published openly on GitHub.
+
+## Customer Segmentation and Behavior
+
+::: {.card-grid}
+::: {.work-card}
+[Group Project · IBM 6540]{.tag}
+
+### H&M Customer Segmentation
+A five-person team analysis of the H&M Personalized Fashion Recommendations dataset. I led the research objective on whether purchase timing differs across customer segments, and built the slides and talking points for it.
+
+[View the deck →](presentation.qmd)
+:::
+
+::: {.work-card}
+[Regression & Classification]{.tag}
+
+### Predicting Time Between Purchases
+Continuing my H&M objective, I modeled average days between purchases by customer segment. I compared Ridge, Lasso, and Elastic Net in tidymodels and walked through data splitting, recipes, and model evaluation.
+
+[GitHub repo →](https://github.com/daisyxhernandez20-oss/IBM-6540-M08-Reflection)
+:::
+
+::: {.work-card}
+[Ensemble Methods]{.tag}
+
+### Bagging and Boosting Notes
+Study notes on random forests, AdaBoost, gradient boosting, and XGBoost, with plain-language explanations of how each one decides and when a marketer would use it.
+
+[GitHub repo →](https://github.com/daisyxhernandez20-oss/m10-ensembles-reflection)
+:::
+:::
+
+## Survey and Customer Insight
+
+::: {.card-grid}
+::: {.work-card}
+[Survey Research · IBM 6500]{.tag}
+
+### Employees Federal Credit Union (Case 31)
+A series of analyses on member survey data, including reliability testing and factor analysis to check which questions hang together and which underlying attitudes drive member satisfaction.
+
+[View the analysis →](https://daisyxhernandez20-oss.github.io/ic-case31-reliability-factor-analysis/)
+:::
+
+::: {.work-card}
+[Nonprofit Client · Capstone]{.tag}
+
+### From Membership to Mission: GEF Donor Journey
+A capstone project for the Glendora Education Foundation, turning $25 "Adopt a STEAM Lab" members into repeat donors. My piece compares digital engagement and giving across existing donors, new October members, and engaged non-members.
+
+[Project repo →](https://github.com/MichelleeeDiazzz/Team2--MSDM-Culminating-Experience-Project-CEP-)
+:::
+:::
+
+## Data Skills
+
+::: {.card-grid}
+::: {.work-card}
+[SQL · BigQuery]{.tag}
+
+### SQL Learning Portfolio
+Worked queries from Introduction to SQL, Introduction to BigQuery, and Intermediate SQL: filtering, aggregating, joins, and CASE logic, each with a short note on the business question behind it.
+
+[View the portfolio →](https://daisyxhernandez20-oss.github.io/ibm-6500-sql-learning-portfolio/)
+:::
+:::
+
+## Tools I use
+
+- R and tidyverse
+- tidymodels
+- Quarto
+- SQL and BigQuery
+- Shiny
+- gt and gtExtras
+- Google Analytics 4
+- Git and GitHub
+{.skill-list}

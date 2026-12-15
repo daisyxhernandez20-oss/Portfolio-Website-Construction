@@ -1,0 +1,96 @@
+---
+pagetitle: "Daisy Hernandez | Social Media and Communications"
+description: "Portfolio of Daisy Hernandez, a social media and communications professional in Southern California with federal public affairs experience and an M.S. in Digital Marketing from Cal Poly Pomona (2027)."
+page-layout: full
+image: images/headshot.jpg
+---
+
+::: {.hero}
+::: {.hero-text}
+[Social Media · Communications · Analytics]{.eyebrow}
+
+# I make content people *stop scrolling for*, then I check the numbers.
+
+[I'm Daisy, a social media and communications professional in Southern California. I've written for federal public affairs offices, made sponsored content for Albertsons SoCal brands, and grown engagement for a real estate office. Now I'm finishing an M.S. in Digital Marketing at Cal Poly Pomona.]{.lede}
+
+::: {.btn-row}
+[See my work](digital-marketing.qmd){.btn-solid}
+[Resume](resume.qmd){.btn-line}
+:::
+:::
+
+::: {.hero-photo}
+![](images/headshot.jpg){fig-alt="Portrait of Daisy Hernandez"}
+:::
+:::
+
+::: {.stats}
+::: {}
+[200%+]{.num}
+[growth in views and interactions at Keller Williams Irvine]{.label}
+:::
+::: {}
+[4]{.num}
+[federal communications internships]{.label}
+:::
+::: {}
+[2]{.num}
+[sponsored reels for Albertsons SoCal]{.label}
+:::
+::: {}
+[2027]{.num}
+[M.S. Digital Marketing, Cal Poly Pomona]{.label}
+:::
+:::
+
+## What I'm looking for
+
+I want a role in social media, publicity, or communications where I own the content calendar, work with media and creative teams, and report on what's working. I'm strongest where creative work and measurement meet.
+
+## Education
+
+**M.S. in Digital Marketing**, California State Polytechnic University, Pomona · *May 2027*
+Coursework in customer analytics, survey research, omnichannel retail, and machine learning for marketing.
+
+**B.A. in Communication Studies**, California State University, Long Beach · *May 2024*
+
+## Experience highlights
+
+::: {.card-grid}
+::: {.work-card}
+[Real Estate · 2025 to present]{.tag}
+
+### Keller Williams Irvine
+I make Instagram and Facebook content for the office and have grown views and interactions by more than 200%.
+:::
+
+::: {.work-card}
+[Federal Public Affairs · 2022 to 2025]{.tag}
+
+### USDA, USAID, SEC, U.S. Forest Service
+I wrote captions and emails, cleared images, and turned account analytics into content for public-facing government channels.
+:::
+
+::: {.work-card}
+[Brand Ambassador · 2023 to 2024]{.tag}
+
+### Intern Queen × Albertsons SoCal
+I made sponsored Instagram reels that got students downloading the Pavilions and Vons apps.
+:::
+:::
+
+## Skills
+
+- Instagram, Facebook, X, LinkedIn
+- CapCut
+- Canva
+- Copywriting and press materials
+- Google Analytics (GA4)
+- Google Ads and Shopping Ads
+- Shopify
+- Salesforce
+- R and Quarto
+- SQL and BigQuery
+- Survey research
+- Microsoft 365
+{.skill-list}

@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: docs
+website:
+  title: "Daisy Hernandez"
+  site-url: "https://daisyxhernandez20-oss.github.io/Portfolio-Website-Construction/"
+  repo-url: "https://github.com/daisyxhernandez20-oss/Portfolio-Website-Construction"
+  description: "Daisy Hernandez is a social media and communications professional finishing an M.S. in Digital Marketing at Cal Poly Pomona, with experience at Keller Williams Irvine, USDA, USAID, the SEC, and the U.S. Forest Service."
+  google-analytics: "G-1KBQXPV5L6"
+  open-graph: true
+  twitter-card: true
+  favicon: images/favicon.png
+  page-navigation: true
+  navbar:
+    background: "#0E1A14"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: resume.qmd
+        text: Resume
+      - href: presentation.qmd
+        text: H&M Segmentation Deck
+      - text: Site Analytics
+        menu:
+          - href: traffic-analytics.qmd
+            text: Website Traffic
+          - href: seo.qmd
+            text: SEO Setup
+    right:
+      - icon: instagram
+        href: https://www.instagram.com/missdaisydior/
+        aria-label: Instagram
+      - icon: linkedin
+        href: https://www.linkedin.com/in/daisymariehernandez/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/daisyxhernandez20-oss
+        aria-label: GitHub
+
+  page-footer:
+    left: "© 2026 Daisy Hernandez"
+    right: "Built with Quarto · Hosted on GitHub Pages"
+
+format:
+  html:
+    theme: [cosmo, styles/theme.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
