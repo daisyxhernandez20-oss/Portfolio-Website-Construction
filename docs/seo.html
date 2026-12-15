@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="How this portfolio site is set up for search engines: metadata, Open Graph, sitemap, and alt text.">
+<meta name="description" content="How Daisy Hernandez’s Quarto portfolio is set up for search engines and social sharing: page titles, meta descriptions, Open Graph, sitemap, and image alt text.">
 
 <title>SEO Setup | Daisy Hernandez – Daisy Hernandez</title>
 <style>
@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -89,10 +124,10 @@ gtag('config', 'G-1KBQXPV5L6', { 'anonymize_ip': true});
 
 
 <meta property="og:title" content="SEO Setup | Daisy Hernandez">
-<meta property="og:description" content="How this portfolio site is set up for search engines: metadata, Open Graph, sitemap, and alt text.">
+<meta property="og:description" content="How Daisy Hernandez’s Quarto portfolio is set up for search engines and social sharing: page titles, meta descriptions, Open Graph, sitemap, and image alt text.">
 <meta property="og:site_name" content="Daisy Hernandez">
 <meta name="twitter:title" content="SEO Setup | Daisy Hernandez">
-<meta name="twitter:description" content="How this portfolio site is set up for search engines: metadata, Open Graph, sitemap, and alt text.">
+<meta name="twitter:description" content="How Daisy Hernandez’s Quarto portfolio is set up for search engines and social sharing: page titles, meta descriptions, Open Graph, sitemap, and image alt text.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -187,7 +222,7 @@ gtag('config', 'G-1KBQXPV5L6', { 'anonymize_ip': true});
 
 <div>
   <div class="description">
-    How this portfolio site is set up for search engines: metadata, Open Graph, sitemap, and alt text.
+    How Daisy Hernandez’s Quarto portfolio is set up for search engines and social sharing: page titles, meta descriptions, Open Graph, sitemap, and image alt text.
   </div>
 </div>
 
@@ -204,9 +239,91 @@ gtag('config', 'G-1KBQXPV5L6', { 'anonymize_ip': true});
 </header>
 
 
-<p><span class="eyebrow">Coming soon</span></p>
+<p><span class="eyebrow">Search · Social Sharing · Accessibility</span></p>
+<p>A portfolio only works if people can find it and it looks right when someone shares it. Here’s how this site is built for search engines, link previews, and screen readers.</p>
+<section id="whats-in-place" class="level2">
+<h2 class="anchored" data-anchor-id="whats-in-place">What’s in place</h2>
+<div class="card-grid">
+<div class="work-card">
+<p><span class="tag">Titles &amp; Descriptions</span></p>
+<section id="unique-metadata-on-every-page" class="level3">
+<h3 class="anchored" data-anchor-id="unique-metadata-on-every-page">Unique metadata on every page</h3>
+<p>Each page has its own <code>pagetitle</code> and a <code>description</code> written for search results. It names who I am, what the page covers, and the employers or projects a recruiter might search for.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Social Previews</span></p>
+<section id="open-graph-and-twitter-cards" class="level3">
+<h3 class="anchored" data-anchor-id="open-graph-and-twitter-cards">Open Graph and Twitter Cards</h3>
+<p>Sharing a link on LinkedIn, iMessage, or X shows a proper preview card with the title, description, and my headshot, not a bare URL.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Crawling</span></p>
+<section id="sitemap-generated-automatically" class="level3">
+<h3 class="anchored" data-anchor-id="sitemap-generated-automatically">Sitemap generated automatically</h3>
+<p>Setting <code>site-url</code> lets Quarto build a <code>sitemap.xml</code> that lists every page, so Google can find and index the whole site.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Accessibility</span></p>
+<section id="alt-text-and-readable-structure" class="level3">
+<h3 class="anchored" data-anchor-id="alt-text-and-readable-structure">Alt text and readable structure</h3>
+<p>Images have descriptive alt text, and each page follows a clean heading order. Screen readers and search engines read the page the same way, so this helps both.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Measurement</span></p>
+<section id="ga4-on-every-page" class="level3">
+<h3 class="anchored" data-anchor-id="ga4-on-every-page">GA4 on every page</h3>
+<p>Google Analytics 4 is added sitewide through one line of config, so every visit, page view, and traffic source is tracked from day one.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Performance</span></p>
+<section id="lightweight-static-pages" class="level3">
+<h3 class="anchored" data-anchor-id="lightweight-static-pages">Lightweight static pages</h3>
+<p>The site is plain HTML hosted on GitHub Pages with no heavy plugins. Pages load fast, and fast pages rank better and keep visitors around.</p>
+</section>
+</div>
+</div>
+</section>
+<section id="the-configuration" class="level2">
+<h2 class="anchored" data-anchor-id="the-configuration">The configuration</h2>
+<p>These lines in <code>_quarto.yml</code> do most of the work:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">website</span><span class="kw">:</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">site-url</span><span class="kw">:</span><span class="at"> </span><span class="st">"https://daisyxhernandez20-oss.github.io/Portfolio-Website-Construction/"</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">description</span><span class="kw">:</span><span class="at"> </span><span class="st">"Daisy Hernandez is a social media and communications professional..."</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">google-analytics</span><span class="kw">:</span><span class="at"> </span><span class="st">"G-XXXXXXXXXX"</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">open-graph</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">twitter-card</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>And each page sets its own search snippet:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pagetitle</span><span class="kw">:</span><span class="at"> </span><span class="st">"Resume | Daisy Hernandez"</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">description</span><span class="kw">:</span><span class="at"> </span><span class="st">"Resume of Daisy Hernandez: communications and social media experience..."</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="target-keywords" class="level2">
+<h2 class="anchored" data-anchor-id="target-keywords">Target keywords</h2>
+<ul>
+<li>Social media manager</li>
+<li>Content strategist</li>
+<li>Communications coordinator</li>
+<li>Digital marketing portfolio</li>
+<li>Cal Poly Pomona MSDM</li>
+<li>Southern California {.skill-list}</li>
+</ul>
+</section>
+<section id="next-steps" class="level2">
+<h2 class="anchored" data-anchor-id="next-steps">Next steps</h2>
+<ul>
+<li>Submit the sitemap in <strong>Google Search Console</strong> so pages are indexed faster</li>
+<li>Add the site link to my LinkedIn, Instagram bio, and resume to build backlinks</li>
+<li>Check which search terms bring visitors in, once Search Console has data</li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

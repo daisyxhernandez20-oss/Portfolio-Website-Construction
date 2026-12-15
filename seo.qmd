@@ -1,7 +1,93 @@
 ---
 title: "SEO Setup"
 pagetitle: "SEO Setup | Daisy Hernandez"
-description: "How this portfolio site is set up for search engines: metadata, Open Graph, sitemap, and alt text."
+description: "How Daisy Hernandez's Quarto portfolio is set up for search engines and social sharing: page titles, meta descriptions, Open Graph, sitemap, and image alt text."
 ---
 
-[Coming soon]{.eyebrow}
+[Search · Social Sharing · Accessibility]{.eyebrow}
+
+A portfolio only works if people can find it and it looks right when someone shares it. Here's how this site is built for search engines, link previews, and screen readers.
+
+## What's in place
+
+::: {.card-grid}
+::: {.work-card}
+[Titles & Descriptions]{.tag}
+
+### Unique metadata on every page
+Each page has its own `pagetitle` and a `description` written for search results. It names who I am, what the page covers, and the employers or projects a recruiter might search for.
+:::
+
+::: {.work-card}
+[Social Previews]{.tag}
+
+### Open Graph and Twitter Cards
+Sharing a link on LinkedIn, iMessage, or X shows a proper preview card with the title, description, and my headshot, not a bare URL.
+:::
+
+::: {.work-card}
+[Crawling]{.tag}
+
+### Sitemap generated automatically
+Setting `site-url` lets Quarto build a `sitemap.xml` that lists every page, so Google can find and index the whole site.
+:::
+
+::: {.work-card}
+[Accessibility]{.tag}
+
+### Alt text and readable structure
+Images have descriptive alt text, and each page follows a clean heading order. Screen readers and search engines read the page the same way, so this helps both.
+:::
+
+::: {.work-card}
+[Measurement]{.tag}
+
+### GA4 on every page
+Google Analytics 4 is added sitewide through one line of config, so every visit, page view, and traffic source is tracked from day one.
+:::
+
+::: {.work-card}
+[Performance]{.tag}
+
+### Lightweight static pages
+The site is plain HTML hosted on GitHub Pages with no heavy plugins. Pages load fast, and fast pages rank better and keep visitors around.
+:::
+:::
+
+## The configuration
+
+These lines in `_quarto.yml` do most of the work:
+
+```yaml
+website:
+  site-url: "https://daisyxhernandez20-oss.github.io/Portfolio-Website-Construction/"
+  description: "Daisy Hernandez is a social media and communications professional..."
+  google-analytics: "G-XXXXXXXXXX"
+  open-graph: true
+  twitter-card: true
+```
+
+And each page sets its own search snippet:
+
+```yaml
+---
+pagetitle: "Resume | Daisy Hernandez"
+description: "Resume of Daisy Hernandez: communications and social media experience..."
+---
+```
+
+## Target keywords
+
+- Social media manager
+- Content strategist
+- Communications coordinator
+- Digital marketing portfolio
+- Cal Poly Pomona MSDM
+- Southern California
+{.skill-list}
+
+## Next steps
+
+* Submit the sitemap in **Google Search Console** so pages are indexed faster
+* Add the site link to my LinkedIn, Instagram bio, and resume to build backlinks
+* Check which search terms bring visitors in, once Search Console has data

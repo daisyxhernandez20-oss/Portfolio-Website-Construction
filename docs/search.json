@@ -116,7 +116,35 @@
     "href": "seo.html",
     "title": "SEO Setup",
     "section": "",
-    "text": "Coming soon"
+    "text": "Search · Social Sharing · Accessibility\nA portfolio only works if people can find it and it looks right when someone shares it. Here’s how this site is built for search engines, link previews, and screen readers."
+  },
+  {
+    "objectID": "seo.html#whats-in-place",
+    "href": "seo.html#whats-in-place",
+    "title": "SEO Setup",
+    "section": "What’s in place",
+    "text": "What’s in place\n\n\nTitles & Descriptions\n\nUnique metadata on every page\nEach page has its own pagetitle and a description written for search results. It names who I am, what the page covers, and the employers or projects a recruiter might search for.\n\n\n\nSocial Previews\n\nOpen Graph and Twitter Cards\nSharing a link on LinkedIn, iMessage, or X shows a proper preview card with the title, description, and my headshot, not a bare URL.\n\n\n\nCrawling\n\nSitemap generated automatically\nSetting site-url lets Quarto build a sitemap.xml that lists every page, so Google can find and index the whole site.\n\n\n\nAccessibility\n\nAlt text and readable structure\nImages have descriptive alt text, and each page follows a clean heading order. Screen readers and search engines read the page the same way, so this helps both.\n\n\n\nMeasurement\n\nGA4 on every page\nGoogle Analytics 4 is added sitewide through one line of config, so every visit, page view, and traffic source is tracked from day one.\n\n\n\nPerformance\n\nLightweight static pages\nThe site is plain HTML hosted on GitHub Pages with no heavy plugins. Pages load fast, and fast pages rank better and keep visitors around."
+  },
+  {
+    "objectID": "seo.html#the-configuration",
+    "href": "seo.html#the-configuration",
+    "title": "SEO Setup",
+    "section": "The configuration",
+    "text": "The configuration\nThese lines in _quarto.yml do most of the work:\nwebsite:\n  site-url: \"https://daisyxhernandez20-oss.github.io/Portfolio-Website-Construction/\"\n  description: \"Daisy Hernandez is a social media and communications professional...\"\n  google-analytics: \"G-XXXXXXXXXX\"\n  open-graph: true\n  twitter-card: true\nAnd each page sets its own search snippet:\n---\npagetitle: \"Resume | Daisy Hernandez\"\ndescription: \"Resume of Daisy Hernandez: communications and social media experience...\"\n---"
+  },
+  {
+    "objectID": "seo.html#target-keywords",
+    "href": "seo.html#target-keywords",
+    "title": "SEO Setup",
+    "section": "Target keywords",
+    "text": "Target keywords\n\nSocial media manager\nContent strategist\nCommunications coordinator\nDigital marketing portfolio\nCal Poly Pomona MSDM\nSouthern California {.skill-list}"
+  },
+  {
+    "objectID": "seo.html#next-steps",
+    "href": "seo.html#next-steps",
+    "title": "SEO Setup",
+    "section": "Next steps",
+    "text": "Next steps\n\nSubmit the sitemap in Google Search Console so pages are indexed faster\nAdd the site link to my LinkedIn, Instagram bio, and resume to build backlinks\nCheck which search terms bring visitors in, once Search Console has data"
   },
   {
     "objectID": "slides/hm-segmentation.html#section",
