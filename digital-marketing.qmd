@@ -54,9 +54,6 @@ I rebuilt Cal Poly Pomona's Farm Store as a working Shopify storefront. It has a
 ::: {.work-card}
 [Certification · Google Skillshop]{.tag}
 
-::: {.work-card}
-[Certification · Google Skillshop]{.tag}
-
 ### Google Shopping Ads Certified
 I passed Google's Shopping Ads certification, covering product feeds, Shopping campaign types, and Performance Max. I then applied it to an omnichannel plan for the CPP Farm Store, choosing which products to push, the campaign type, and the KPIs to watch.
 
