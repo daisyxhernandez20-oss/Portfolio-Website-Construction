@@ -1,0 +1,106 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap');
+
+$forest: #0E1A14;
+$forest-2: #1B3326;
+$burgundy: #6B1D2A;
+$burgundy-soft: #C8707C;
+$cream: #EEE6D4;
+$sage: #9DB59F;
+
+$body-bg: $forest;
+$body-color: $cream;
+$link-color: $burgundy-soft;
+$presentation-heading-color: $cream;
+$presentation-heading-font: "Fraunces", serif;
+$font-family-sans-serif: "Manrope", sans-serif;
+$presentation-font-size-root: 34px;
+
+/*-- scss:rules --*/
+.reveal h1, .reveal h2 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.reveal h2 {
+  border-bottom: 3px solid $burgundy;
+  padding-bottom: 0.2em;
+}
+
+.reveal table {
+  font-size: 0.8em;
+  border-color: $forest-2;
+}
+
+.reveal table th {
+  color: $sage;
+}
+
+.reveal .callout {
+  background: $forest-2;
+  border-left: 6px solid $burgundy-soft;
+  padding: 0.6em 0.9em;
+  border-radius: 6px;
+  margin-top: 0.6em;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6em;
+  margin-bottom: 0.8em;
+}
+
+.kpi {
+  background: $forest-2;
+  border-top: 4px solid $burgundy-soft;
+  border-radius: 8px;
+  padding: 0.5em;
+  text-align: center;
+}
+
+.kpi .num {
+  display: block;
+  font-family: "Fraunces", serif;
+  font-size: 1.8em;
+  color: $cream;
+}
+
+.kpi .lbl {
+  display: block;
+  font-size: 0.6em;
+  color: $sage;
+}
+
+.swatches {
+  display: flex;
+  gap: 0.4em;
+  margin-top: 1em;
+}
+
+.sw {
+  display: inline-block;
+  width: 3em;
+  height: 3em;
+  border-radius: 8px;
+  border: 1px solid $sage;
+}
+
+.sw.forest   { background: $forest-2; }
+.sw.burgundy { background: $burgundy; }
+.sw.cream    { background: $cream; }
+.sw.sage     { background: $sage; }
+
+.reveal .btn {
+  display: inline-block;
+  margin-top: 0.8em;
+  padding: 0.4em 1em;
+  background: $burgundy;
+  color: $cream;
+  border-radius: 6px;
+  font-size: 0.7em;
+}
+
+.reveal .slide-number {
+  color: $sage;
+}

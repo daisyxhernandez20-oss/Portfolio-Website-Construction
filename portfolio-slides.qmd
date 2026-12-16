@@ -1,0 +1,247 @@
+---
+title: "Daisy Hernandez"
+subtitle: "Portfolio Website Walkthrough"
+author: "M.S. Digital Marketing, Cal Poly Pomona"
+date: today
+format:
+  revealjs:
+    theme: [default, styles/slides.scss]
+    slide-number: true
+    transition: fade
+    progress: true
+    hash: true
+    embed-resources: false
+execute:
+  echo: false
+---
+
+## Who This Site Is For
+
+::: {.columns}
+::: {.column width="55%"}
+**Target audience**
+
+Hiring managers and recruiters for:
+
+* Social media manager roles
+* Content and communications roles
+* Digital marketing roles that value analytics
+:::
+
+::: {.column width="45%"}
+::: {.callout}
+**Goal:** show that I can create content *and* measure it.
+:::
+:::
+:::
+
+::: {.notes}
+Hi, I'm Daisy Hernandez, and I'm finishing my M.S. in Digital Marketing at Cal Poly Pomona. I built this portfolio for hiring managers looking for a social media or content marketer who also understands analytics. Everything on the site is built to show both sides: the creative work and the data behind it.
+:::
+
+## Site Structure
+
+| Tab | What it shows |
+|:----|:--------------|
+| Home | Bio, education, skills, highlights |
+| Digital Marketing | Sponsored reels, campaign work, Google Shopping Ads certification |
+| Marketing Analytics | H&M segmentation, survey analysis, SQL portfolio |
+| Resume | Experience and downloadable PDF |
+| H&M Segmentation Deck | Revealjs presentation |
+| Site Analytics | Website traffic report and SEO setup |
+
+: {.striped}
+
+::: {.notes}
+The site has six main sections. Home, Digital Marketing, Marketing Analytics, and Resume, plus my H&M presentation and a Site Analytics menu that holds my traffic report and SEO setup.
+:::
+
+## Design Philosophy
+
+::: {.columns}
+::: {.column width="50%"}
+* **Colors:** dark forest green with burgundy accents
+* **Type:** Fraunces serif headlines, Manrope body text
+* **Layout:** custom hero and card grids, not a default template
+* **Tone:** professional but personal
+:::
+
+::: {.column width="50%"}
+::: {.swatches}
+[ ]{.sw .forest} [ ]{.sw .burgundy} [ ]{.sw .cream} [ ]{.sw .sage}
+:::
+:::
+:::
+
+::: {.notes}
+For the design, I wanted something polished that still felt like me. I chose a dark forest green with burgundy accents, and paired a serif headline font with a clean sans serif for body text. I built a custom layout with card grids instead of using a default template.
+:::
+
+## Brief Tour
+
+::: {.columns}
+::: {.column width="50%"}
+**Digital Marketing**
+
+* Sponsored Instagram reels for Albertsons SoCal (Pavilions and Vons)
+* CPP Farm Store campaign plan and creative brief
+* Google Shopping Ads certification
+* Shopify to Google Merchant Center lab
+:::
+
+::: {.column width="50%"}
+**Marketing Analytics**
+
+* H&M customer segmentation (R, tidymodels)
+* EFCU survey reliability and factor analysis
+* SQL and BigQuery learning portfolio
+
+**Resume**
+
+* Keller Williams Irvine, USDA, USAID, SEC, U.S. Forest Service
+* Downloadable one page PDF
+:::
+:::
+
+::: {.notes}
+Here's a quick tour of the content. Digital Marketing shows my sponsored reels for Albertsons SoCal, my CPP Farm Store campaign work, and my Google Shopping Ads certification. Marketing Analytics holds my data projects, including the H&M segmentation, my survey analysis, and my SQL portfolio. The Resume page covers my experience and has a downloadable PDF.
+:::
+
+# Website Traffic Analytics
+
+::: {.notes}
+Next, the web traffic analytics page.
+:::
+
+## Tracking Setup and Results
+
+::: {.kpis}
+::: {.kpi}
+[15]{.num}
+[Active users]{.lbl}
+:::
+::: {.kpi}
+[39]{.num}
+[Page views]{.lbl}
+:::
+::: {.kpi}
+[115]{.num}
+[Events]{.lbl}
+:::
+::: {.kpi}
+[20%]{.num}
+[Engagement rate]{.lbl}
+:::
+:::
+
+* GA4 added sitewide with one line in `_quarto.yml`
+* 100% of sessions came through **Direct** traffic so far
+
+::: {.notes}
+To measure performance, I added Google Analytics 4 to every page with a single line in my Quarto config file. Since launch, the site has had 15 active users, 39 page views, and 115 events, with a 20 percent engagement rate. All traffic so far is Direct, because I haven't promoted the site on social media yet.
+:::
+
+## Key Finding: The Home Page Leaks Attention
+
+| Page | Views | Avg. engagement |
+|:-----|------:|----------------:|
+| Home | 15 | **2s** |
+| SEO Setup | 3 | **44s** |
+| Resume | 2 | 13s |
+| Digital Marketing | 1 | 13s |
+
+: {.striped}
+
+::: {.callout}
+Visitors who go deeper stay. The home page needs a stronger call to action.
+:::
+
+::: {.notes}
+This is my most useful finding. The home page gets almost every visit, but people stay there for only about 2 seconds. Visitors who go deeper spend much more time, up to 44 seconds on the SEO page and 13 on my resume. So the content holds attention once people reach it, and the home page needs a stronger call to action.
+:::
+
+## Devices and Data Quality
+
+::: {.columns}
+::: {.column width="50%"}
+**Devices**
+
+* Desktop: 10 users (67%)
+* Mobile: 5 users (33%)
+
+Fits a recruiter audience on laptops.
+:::
+
+::: {.column width="50%"}
+**Data quality flags**
+
+* My own `quarto preview` testing was counted
+* Single visits from 6 countries look like bots
+* Only a few days of data so far
+:::
+:::
+
+::: {.notes}
+Two thirds of visitors used a desktop, which fits a recruiter audience. I also flagged data quality issues. Some page views came from my own testing on my laptop, and the single visits from overseas are most likely bots or crawlers.
+:::
+
+## Recommendations
+
+1. Track **resume downloads** as a GA4 key event
+2. Add a clear **call to action** at the top of the home page
+3. Promote with **UTM links** on LinkedIn and Instagram
+4. **Filter internal traffic** in GA4
+5. Keep testing every page on **mobile**
+
+::: {.notes}
+Based on this, my next steps are to track resume downloads as a key event, strengthen the home page call to action, promote the site with UTM tagged links on LinkedIn and Instagram, and filter out my own internal traffic.
+:::
+
+# Revealjs Presentation Tab
+
+::: {.notes}
+Finally, the presentation tab.
+:::
+
+## H&M Customer Segmentation
+
+* Group project using the **H&M Personalized Fashion Recommendations** dataset
+* My research objective: do **purchase timing patterns** differ across customer segments?
+* Built entirely in **Quarto + R**, so slides, code, and charts live in one reproducible file
+* Same Revealjs format as this presentation
+
+::: {.notes}
+This tab showcases a Revealjs presentation from my customer analytics group project, which segments H&M customers using the H&M Personalized Fashion Recommendations dataset. My part looked at whether purchase timing patterns differ across segments. Like this presentation, the deck is built entirely in Quarto, so the slides, R code, and charts all live in one reproducible file.
+:::
+
+## How I Styled the Slides
+
+```{.scss code-line-numbers="2-5|8-10"}
+/*-- scss:defaults --*/
+$forest:   #0E1A14;
+$burgundy: #6B1D2A;
+$cream:    #EEE6D4;
+$font-family-sans-serif: "Manrope", sans-serif;
+
+/*-- scss:rules --*/
+.reveal h2 {
+  font-family: "Fraunces", serif;
+}
+```
+
+* Custom SCSS theme layered on top of the default Revealjs theme
+* Variables set the palette and fonts once, so every slide stays consistent
+
+::: {.notes}
+To style the slides, I used a custom SCSS theme. The variables at the top set my color palette and fonts once. Then the rules section styles specific elements, like the serif slide titles. Because everything comes from one file, every slide stays consistent without formatting each one by hand, and if the data changes, I just re-render.
+:::
+
+## Thank You {.center}
+
+[daisyxhernandez20-oss.github.io/Portfolio-Website-Construction](https://daisyxhernandez20-oss.github.io/Portfolio-Website-Construction/)
+
+[github.com/daisyxhernandez20-oss/Portfolio-Website-Construction](https://github.com/daisyxhernandez20-oss/Portfolio-Website-Construction)
+
+::: {.notes}
+Thanks for watching. You can explore the full site and all the code behind it on my GitHub.
+::: 
