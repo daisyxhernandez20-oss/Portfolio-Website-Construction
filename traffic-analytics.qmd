@@ -1,7 +1,211 @@
 ---
-title: "Website Traffic"
+title: "Website Traffic Analytics"
 pagetitle: "Website Traffic Analytics | Daisy Hernandez"
-description: "Google Analytics 4 traffic report for Daisy Hernandez's portfolio website."
+description: "A GA4 analysis of traffic to Daisy Hernandez's portfolio website: users, acquisition channels, top pages, devices, and locations, with recommendations to grow engaged visits."
+execute:
+  echo: false
+  warning: false
+  message: false
 ---
 
-[Coming soon]{.eyebrow}
+```{r}
+#| label: setup
+library(ggplot2)
+
+cream    <- "#EEE6D4"
+burgundy <- "#C8707C"
+sage     <- "#9DB59F"
+grid     <- "#2F5240"
+
+theme_site <- function() {
+  theme_minimal(base_size = 13) +
+    theme(
+      plot.background  = element_rect(fill = "transparent", color = NA),
+      panel.background = element_rect(fill = "transparent", color = NA),
+      panel.grid.major.y = element_blank(),
+      panel.grid.minor = element_blank(),
+      panel.grid.major.x = element_line(color = grid),
+      text  = element_text(color = cream),
+      axis.text = element_text(color = cream),
+      plot.title = element_text(face = "bold", color = cream)
+    )
+}
+```
+
+[GA4 · Web Analytics · Site Performance]{.eyebrow}
+
+## Executive Summary
+
+I installed Google Analytics 4 on this portfolio so I could see who visits, how they find the site, and which projects hold their attention. In the first days after launch, the site drew **15 active users**, **39 page views**, and **115 events**. All sessions came through **Direct** traffic, two thirds of visitors used a **desktop**, and the **Resume** and **SEO Setup** pages kept people the longest. The home page gets nearly every visit but holds attention for only about 2 seconds, which makes it the biggest opportunity for improvement.
+
+## Business Problem and Objectives
+
+A portfolio only does its job if the right people find it and reach the pages that show my strengths. Without tracking, I would have no way to tell whether recruiters see my resume, which projects get attention, or where visitors leave.
+
+**Intended audience:** me, as the site owner, and hiring managers or instructors reviewing how I apply web analytics to a real website.
+
+**Objectives**
+
+1. Measure overall reach and engagement since launch.
+2. Identify which channels bring visitors to the site.
+3. Find which pages and projects get the most views and the longest engagement.
+4. Compare desktop and mobile use.
+5. Spot data quality issues that could distort the numbers.
+
+## Data and Source
+
+| Item | Detail |
+|:-----|:-------|
+| Tool | Google Analytics 4, property "Portfolio Website" |
+| Tracking | Sitewide GA4 tag added through `google-analytics` in `_quarto.yml` |
+| Date range | Last 28 days (Nov 18 to Dec 15, 2026); data begins at launch on Dec 13 |
+| Reports used | Home, Traffic acquisition, Pages and screens, Tech details, Demographic details |
+
+: Data source summary {.striped}
+
+## Methods
+
+* Descriptive KPI summary of users, sessions, views, events, and engagement rate
+* Acquisition analysis by session primary channel group
+* Page level comparison of views, users, and average engagement time
+* Device and country breakdowns
+* Data quality review to separate real visitors from my own testing and likely bot traffic
+* Charts built in R with `ggplot2`
+
+## Results
+
+### Key Metrics
+
+::: {.card-grid}
+::: {.work-card}
+[Reach]{.tag}
+
+### 15 active users
+16 new users across 15 sessions since launch.
+:::
+
+::: {.work-card}
+[Content]{.tag}
+
+### 39 page views
+About 2.6 views per user, with 115 events recorded.
+:::
+
+::: {.work-card}
+[Engagement]{.tag}
+
+### 20% engagement rate
+3 of 15 sessions were engaged, with 15 seconds of average engagement time.
+:::
+
+::: {.work-card}
+[Conversions]{.tag}
+
+### 0 key events
+No conversion events are set up yet. This is the first fix on my list.
+:::
+:::
+
+### How Visitors Found the Site
+
+| Channel | Sessions | Engaged sessions | Engagement rate |
+|:--------|---------:|-----------------:|----------------:|
+| Direct | 15 (100%) | 3 | 20% |
+
+: Traffic acquisition by session primary channel group {.striped}
+
+Every session came through **Direct** traffic, meaning visitors typed the URL or opened a shared link that carried no source information. Links shared in texts, emails, and some apps show up as Direct. Since I haven't promoted the site on LinkedIn or Instagram yet, no social or referral traffic appears.
+
+### Top Pages
+
+```{r}
+#| label: fig-pages
+#| fig-cap: "Average engagement time by page on the live site"
+#| fig-height: 4
+
+pages <- data.frame(
+  page = c("Home", "SEO Setup", "Resume", "Digital Marketing",
+           "Marketing Analytics", "Presentation", "H&M Slides"),
+  views = c(15, 3, 2, 1, 1, 1, 1),
+  seconds = c(2, 44, 13, 13, 5, 5, 3)
+)
+pages$page <- reorder(pages$page, pages$seconds)
+
+ggplot(pages, aes(x = seconds, y = page)) +
+  geom_col(fill = burgundy, width = 0.6) +
+  geom_text(aes(label = paste0(seconds, "s")), hjust = -0.2, color = cream) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(x = "Average engagement time (seconds)", y = NULL) +
+  theme_site()
+```
+
+| Page | Views | Active users | Avg. engagement time |
+|:-----|------:|-------------:|---------------------:|
+| Home | 15 | 14 | 2s |
+| SEO Setup | 3 | 1 | 44s |
+| Resume | 2 | 1 | 13s |
+| Digital Marketing | 1 | 1 | 13s |
+| Marketing Analytics | 1 | 1 | 5s |
+| Presentation | 1 | 1 | 5s |
+| H&M Segmentation Slides | 1 | 1 | 3s |
+
+: Live site pages (Pages and screens report) {.striped}
+
+The home page gets almost every visit, but visitors spend only about **2 seconds** there on average, so many leave without clicking further. Visitors who go deeper spend real time on the **SEO Setup** and **Resume** pages, which shows the content beyond the home page holds attention once people reach it.
+
+### Devices
+
+```{r}
+#| label: fig-devices
+#| fig-cap: "Active users by device category"
+#| fig-height: 2.4
+
+devices <- data.frame(
+  device = c("Desktop", "Mobile"),
+  users = c(10, 5)
+)
+
+ggplot(devices, aes(x = users, y = reorder(device, users))) +
+  geom_col(fill = sage, width = 0.55) +
+  geom_text(aes(label = paste0(users, " (", round(users / sum(users) * 100), "%)")),
+            hjust = -0.15, color = cream) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.3))) +
+  labs(x = "Active users", y = NULL) +
+  theme_site()
+```
+
+Two thirds of visitors used a desktop (10 users), and one third used a phone (5 users). Desktop sessions were also more often engaged (2 of 3 engaged sessions). This fits a portfolio, since recruiters usually review candidates on a laptop, but a third of visits on mobile means the layout still needs to work well on small screens.
+
+### Location
+
+| Country | Active users |
+|:--------|-------------:|
+| United States | 8 |
+| Belarus | 1 |
+| Czechia | 1 |
+| Germany | 1 |
+| Israel | 1 |
+| Iran | 1 |
+| Netherlands | 1 |
+
+: Active users by country, last 7 days {.striped}
+
+Most real visitors are in the United States. The single visits from six other countries arrived with no referral source and very short sessions, a pattern typical of bots and web crawlers rather than recruiters.
+
+## Data Quality Notes
+
+* **My own testing is counted.** Some page paths appear without the `/Portfolio-Website-Construction/` prefix (for example `/`, `/resume.html`, and `/marketing-analytics.html`). Those views came from my laptop while I previewed the site with `quarto preview`, so they inflate engagement on those pages.
+* **Likely bot traffic.** The one-user visits from overseas probably come from automated crawlers.
+* **Small sample.** With only a few days of data, these results show early direction, not firm trends.
+
+## Recommendations
+
+1. **Set up a key event for resume downloads.** Mark `file_download` as a key event in GA4 so I can measure the one action that matters most for a job search.
+2. **Strengthen the home page.** Add a clearer call to action near the top, such as "View my work" and "Download my resume," to move visitors past the 2-second glance.
+3. **Promote with UTM links.** Share the site on LinkedIn and in my Instagram bio (missdaisydior) using UTM-tagged links, so those visits show up as their own channels instead of Direct.
+4. **Filter internal traffic.** Define my own traffic in GA4 under Admin > Data streams > Configure tag settings > Define internal traffic, then turn on the internal traffic filter.
+5. **Keep testing on mobile.** A third of visitors use phones, so check every page on a phone after each update.
+
+## Limitations and Next Steps
+
+This analysis covers only the first few days after launch, includes some of my own visits, and has no conversion events yet. Next, I will add the resume download key event, filter internal traffic, start UTM-tagged promotion, and revisit these reports after 30 days to compare channels and see whether the home page changes improve engagement.

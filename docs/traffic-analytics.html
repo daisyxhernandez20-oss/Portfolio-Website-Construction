@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Google Analytics 4 traffic report for Daisy Hernandez’s portfolio website.">
+<meta name="description" content="A GA4 analysis of traffic to Daisy Hernandez’s portfolio website: users, acquisition channels, top pages, devices, and locations, with recommendations to grow engaged visits.">
 
 <title>Website Traffic Analytics | Daisy Hernandez – Daisy Hernandez</title>
 <style>
@@ -89,11 +89,15 @@ gtag('config', 'G-1KBQXPV5L6', { 'anonymize_ip': true});
 
 
 <meta property="og:title" content="Website Traffic Analytics | Daisy Hernandez">
-<meta property="og:description" content="Google Analytics 4 traffic report for Daisy Hernandez’s portfolio website.">
+<meta property="og:description" content="A GA4 analysis of traffic to Daisy Hernandez’s portfolio website: users, acquisition channels, top pages, devices, and locations, with recommendations to grow engaged visits.">
+<meta property="og:image" content="https://daisyxhernandez20-oss.github.io/Portfolio-Website-Construction/traffic-analytics_files/figure-html/fig-pages-1.png">
 <meta property="og:site_name" content="Daisy Hernandez">
+<meta property="og:image:height" content="768">
+<meta property="og:image:width" content="1344">
 <meta name="twitter:title" content="Website Traffic Analytics | Daisy Hernandez">
-<meta name="twitter:description" content="Google Analytics 4 traffic report for Daisy Hernandez’s portfolio website.">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:description" content="A GA4 analysis of traffic to Daisy Hernandez’s portfolio website: users, acquisition channels, top pages, devices, and locations, with recommendations to grow engaged visits.">
+<meta name="twitter:image" content="https://daisyxhernandez20-oss.github.io/Portfolio-Website-Construction/traffic-analytics_files/figure-html/fig-pages-1.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -182,12 +186,12 @@ gtag('config', 'G-1KBQXPV5L6', { 'anonymize_ip': true});
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Website Traffic</h1>
+<h1 class="title">Website Traffic Analytics</h1>
 </div>
 
 <div>
   <div class="description">
-    Google Analytics 4 traffic report for Daisy Hernandez’s portfolio website.
+    A GA4 analysis of traffic to Daisy Hernandez’s portfolio website: users, acquisition channels, top pages, devices, and locations, with recommendations to grow engaged visits.
   </div>
 </div>
 
@@ -204,9 +208,286 @@ gtag('config', 'G-1KBQXPV5L6', { 'anonymize_ip': true});
 </header>
 
 
-<p><span class="eyebrow">Coming soon</span></p>
+<p><span class="eyebrow">GA4 · Web Analytics · Site Performance</span></p>
+<section id="executive-summary" class="level2">
+<h2 class="anchored" data-anchor-id="executive-summary">Executive Summary</h2>
+<p>I installed Google Analytics 4 on this portfolio so I could see who visits, how they find the site, and which projects hold their attention. In the first days after launch, the site drew <strong>15 active users</strong>, <strong>39 page views</strong>, and <strong>115 events</strong>. All sessions came through <strong>Direct</strong> traffic, two thirds of visitors used a <strong>desktop</strong>, and the <strong>Resume</strong> and <strong>SEO Setup</strong> pages kept people the longest. The home page gets nearly every visit but holds attention for only about 2 seconds, which makes it the biggest opportunity for improvement.</p>
+</section>
+<section id="business-problem-and-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="business-problem-and-objectives">Business Problem and Objectives</h2>
+<p>A portfolio only does its job if the right people find it and reach the pages that show my strengths. Without tracking, I would have no way to tell whether recruiters see my resume, which projects get attention, or where visitors leave.</p>
+<p><strong>Intended audience:</strong> me, as the site owner, and hiring managers or instructors reviewing how I apply web analytics to a real website.</p>
+<p><strong>Objectives</strong></p>
+<ol type="1">
+<li>Measure overall reach and engagement since launch.</li>
+<li>Identify which channels bring visitors to the site.</li>
+<li>Find which pages and projects get the most views and the longest engagement.</li>
+<li>Compare desktop and mobile use.</li>
+<li>Spot data quality issues that could distort the numbers.</li>
+</ol>
+</section>
+<section id="data-and-source" class="level2">
+<h2 class="anchored" data-anchor-id="data-and-source">Data and Source</h2>
+<table class="table-striped caption-top table">
+<caption>Data source summary</caption>
+<colgroup>
+<col style="width: 42%">
+<col style="width: 57%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Item</th>
+<th style="text-align: left;">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Tool</td>
+<td style="text-align: left;">Google Analytics 4, property “Portfolio Website”</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tracking</td>
+<td style="text-align: left;">Sitewide GA4 tag added through <code>google-analytics</code> in <code>_quarto.yml</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Date range</td>
+<td style="text-align: left;">Last 28 days (Nov 18 to Dec 15, 2026); data begins at launch on Dec 13</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Reports used</td>
+<td style="text-align: left;">Home, Traffic acquisition, Pages and screens, Tech details, Demographic details</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="methods" class="level2">
+<h2 class="anchored" data-anchor-id="methods">Methods</h2>
+<ul>
+<li>Descriptive KPI summary of users, sessions, views, events, and engagement rate</li>
+<li>Acquisition analysis by session primary channel group</li>
+<li>Page level comparison of views, users, and average engagement time</li>
+<li>Device and country breakdowns</li>
+<li>Data quality review to separate real visitors from my own testing and likely bot traffic</li>
+<li>Charts built in R with <code>ggplot2</code></li>
+</ul>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<section id="key-metrics" class="level3">
+<h3 class="anchored" data-anchor-id="key-metrics">Key Metrics</h3>
+<div class="card-grid">
+<div class="work-card">
+<p><span class="tag">Reach</span></p>
+<section id="active-users" class="level3">
+<h3 class="anchored" data-anchor-id="active-users">15 active users</h3>
+<p>16 new users across 15 sessions since launch.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Content</span></p>
+<section id="page-views" class="level3">
+<h3 class="anchored" data-anchor-id="page-views">39 page views</h3>
+<p>About 2.6 views per user, with 115 events recorded.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Engagement</span></p>
+<section id="engagement-rate" class="level3">
+<h3 class="anchored" data-anchor-id="engagement-rate">20% engagement rate</h3>
+<p>3 of 15 sessions were engaged, with 15 seconds of average engagement time.</p>
+</section>
+</div>
+<div class="work-card">
+<p><span class="tag">Conversions</span></p>
+<section id="key-events" class="level3">
+<h3 class="anchored" data-anchor-id="key-events">0 key events</h3>
+<p>No conversion events are set up yet. This is the first fix on my list.</p>
+</section>
+</div>
+</div>
+</section>
+<section id="how-visitors-found-the-site" class="level3">
+<h3 class="anchored" data-anchor-id="how-visitors-found-the-site">How Visitors Found the Site</h3>
+<table class="table-striped caption-top table">
+<caption>Traffic acquisition by session primary channel group</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Channel</th>
+<th style="text-align: right;">Sessions</th>
+<th style="text-align: right;">Engaged sessions</th>
+<th style="text-align: right;">Engagement rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Direct</td>
+<td style="text-align: right;">15 (100%)</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">20%</td>
+</tr>
+</tbody>
+</table>
+<p>Every session came through <strong>Direct</strong> traffic, meaning visitors typed the URL or opened a shared link that carried no source information. Links shared in texts, emails, and some apps show up as Direct. Since I haven’t promoted the site on LinkedIn or Instagram yet, no social or referral traffic appears.</p>
+</section>
+<section id="top-pages" class="level3">
+<h3 class="anchored" data-anchor-id="top-pages">Top Pages</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-pages" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="traffic-analytics_files/figure-html/fig-pages-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Average engagement time by page on the live site
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<table class="table-striped caption-top table">
+<caption>Live site pages (Pages and screens report)</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Page</th>
+<th style="text-align: right;">Views</th>
+<th style="text-align: right;">Active users</th>
+<th style="text-align: right;">Avg. engagement time</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Home</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">2s</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SEO Setup</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">44s</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Resume</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">13s</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Digital Marketing</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">13s</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Marketing Analytics</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5s</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Presentation</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5s</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">H&amp;M Segmentation Slides</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3s</td>
+</tr>
+</tbody>
+</table>
+<p>The home page gets almost every visit, but visitors spend only about <strong>2 seconds</strong> there on average, so many leave without clicking further. Visitors who go deeper spend real time on the <strong>SEO Setup</strong> and <strong>Resume</strong> pages, which shows the content beyond the home page holds attention once people reach it.</p>
+</section>
+<section id="devices" class="level3">
+<h3 class="anchored" data-anchor-id="devices">Devices</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-devices" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-devices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="traffic-analytics_files/figure-html/fig-devices-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-devices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Active users by device category
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Two thirds of visitors used a desktop (10 users), and one third used a phone (5 users). Desktop sessions were also more often engaged (2 of 3 engaged sessions). This fits a portfolio, since recruiters usually review candidates on a laptop, but a third of visits on mobile means the layout still needs to work well on small screens.</p>
+</section>
+<section id="location" class="level3">
+<h3 class="anchored" data-anchor-id="location">Location</h3>
+<table class="table-striped caption-top table">
+<caption>Active users by country, last 7 days</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Active users</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">United States</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Belarus</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Czechia</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Germany</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Israel</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Iran</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Netherlands</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p>Most real visitors are in the United States. The single visits from six other countries arrived with no referral source and very short sessions, a pattern typical of bots and web crawlers rather than recruiters.</p>
+</section>
+</section>
+<section id="data-quality-notes" class="level2">
+<h2 class="anchored" data-anchor-id="data-quality-notes">Data Quality Notes</h2>
+<ul>
+<li><strong>My own testing is counted.</strong> Some page paths appear without the <code>/Portfolio-Website-Construction/</code> prefix (for example <code>/</code>, <code>/resume.html</code>, and <code>/marketing-analytics.html</code>). Those views came from my laptop while I previewed the site with <code>quarto preview</code>, so they inflate engagement on those pages.</li>
+<li><strong>Likely bot traffic.</strong> The one-user visits from overseas probably come from automated crawlers.</li>
+<li><strong>Small sample.</strong> With only a few days of data, these results show early direction, not firm trends.</li>
+</ul>
+</section>
+<section id="recommendations" class="level2">
+<h2 class="anchored" data-anchor-id="recommendations">Recommendations</h2>
+<ol type="1">
+<li><strong>Set up a key event for resume downloads.</strong> Mark <code>file_download</code> as a key event in GA4 so I can measure the one action that matters most for a job search.</li>
+<li><strong>Strengthen the home page.</strong> Add a clearer call to action near the top, such as “View my work” and “Download my resume,” to move visitors past the 2-second glance.</li>
+<li><strong>Promote with UTM links.</strong> Share the site on LinkedIn and in my Instagram bio (missdaisydior) using UTM-tagged links, so those visits show up as their own channels instead of Direct.</li>
+<li><strong>Filter internal traffic.</strong> Define my own traffic in GA4 under Admin &gt; Data streams &gt; Configure tag settings &gt; Define internal traffic, then turn on the internal traffic filter.</li>
+<li><strong>Keep testing on mobile.</strong> A third of visitors use phones, so check every page on a phone after each update.</li>
+</ol>
+</section>
+<section id="limitations-and-next-steps" class="level2">
+<h2 class="anchored" data-anchor-id="limitations-and-next-steps">Limitations and Next Steps</h2>
+<p>This analysis covers only the first few days after launch, includes some of my own visits, and has no conversion events yet. Next, I will add the resume download key event, filter internal traffic, start UTM-tagged promotion, and revisit these reports after 30 days to compare channels and see whether the home page changes improve engagement.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

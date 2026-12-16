@@ -2,9 +2,65 @@
   {
     "objectID": "traffic-analytics.html",
     "href": "traffic-analytics.html",
-    "title": "Website Traffic",
+    "title": "Website Traffic Analytics",
     "section": "",
-    "text": "Coming soon"
+    "text": "GA4 · Web Analytics · Site Performance"
+  },
+  {
+    "objectID": "traffic-analytics.html#executive-summary",
+    "href": "traffic-analytics.html#executive-summary",
+    "title": "Website Traffic Analytics",
+    "section": "Executive Summary",
+    "text": "Executive Summary\nI installed Google Analytics 4 on this portfolio so I could see who visits, how they find the site, and which projects hold their attention. In the first days after launch, the site drew 15 active users, 39 page views, and 115 events. All sessions came through Direct traffic, two thirds of visitors used a desktop, and the Resume and SEO Setup pages kept people the longest. The home page gets nearly every visit but holds attention for only about 2 seconds, which makes it the biggest opportunity for improvement."
+  },
+  {
+    "objectID": "traffic-analytics.html#business-problem-and-objectives",
+    "href": "traffic-analytics.html#business-problem-and-objectives",
+    "title": "Website Traffic Analytics",
+    "section": "Business Problem and Objectives",
+    "text": "Business Problem and Objectives\nA portfolio only does its job if the right people find it and reach the pages that show my strengths. Without tracking, I would have no way to tell whether recruiters see my resume, which projects get attention, or where visitors leave.\nIntended audience: me, as the site owner, and hiring managers or instructors reviewing how I apply web analytics to a real website.\nObjectives\n\nMeasure overall reach and engagement since launch.\nIdentify which channels bring visitors to the site.\nFind which pages and projects get the most views and the longest engagement.\nCompare desktop and mobile use.\nSpot data quality issues that could distort the numbers."
+  },
+  {
+    "objectID": "traffic-analytics.html#data-and-source",
+    "href": "traffic-analytics.html#data-and-source",
+    "title": "Website Traffic Analytics",
+    "section": "Data and Source",
+    "text": "Data and Source\n\nData source summary\n\n\n\n\n\n\nItem\nDetail\n\n\n\n\nTool\nGoogle Analytics 4, property “Portfolio Website”\n\n\nTracking\nSitewide GA4 tag added through google-analytics in _quarto.yml\n\n\nDate range\nLast 28 days (Nov 18 to Dec 15, 2026); data begins at launch on Dec 13\n\n\nReports used\nHome, Traffic acquisition, Pages and screens, Tech details, Demographic details"
+  },
+  {
+    "objectID": "traffic-analytics.html#methods",
+    "href": "traffic-analytics.html#methods",
+    "title": "Website Traffic Analytics",
+    "section": "Methods",
+    "text": "Methods\n\nDescriptive KPI summary of users, sessions, views, events, and engagement rate\nAcquisition analysis by session primary channel group\nPage level comparison of views, users, and average engagement time\nDevice and country breakdowns\nData quality review to separate real visitors from my own testing and likely bot traffic\nCharts built in R with ggplot2"
+  },
+  {
+    "objectID": "traffic-analytics.html#results",
+    "href": "traffic-analytics.html#results",
+    "title": "Website Traffic Analytics",
+    "section": "Results",
+    "text": "Results\n\nKey Metrics\n\n\nReach\n\n15 active users\n16 new users across 15 sessions since launch.\n\n\n\nContent\n\n39 page views\nAbout 2.6 views per user, with 115 events recorded.\n\n\n\nEngagement\n\n20% engagement rate\n3 of 15 sessions were engaged, with 15 seconds of average engagement time.\n\n\n\nConversions\n\n0 key events\nNo conversion events are set up yet. This is the first fix on my list.\n\n\n\n\n\nHow Visitors Found the Site\n\nTraffic acquisition by session primary channel group\n\n\nChannel\nSessions\nEngaged sessions\nEngagement rate\n\n\n\n\nDirect\n15 (100%)\n3\n20%\n\n\n\nEvery session came through Direct traffic, meaning visitors typed the URL or opened a shared link that carried no source information. Links shared in texts, emails, and some apps show up as Direct. Since I haven’t promoted the site on LinkedIn or Instagram yet, no social or referral traffic appears.\n\n\nTop Pages\n\n\n\n\n\n\n\n\nFigure 1: Average engagement time by page on the live site\n\n\n\n\n\n\nLive site pages (Pages and screens report)\n\n\nPage\nViews\nActive users\nAvg. engagement time\n\n\n\n\nHome\n15\n14\n2s\n\n\nSEO Setup\n3\n1\n44s\n\n\nResume\n2\n1\n13s\n\n\nDigital Marketing\n1\n1\n13s\n\n\nMarketing Analytics\n1\n1\n5s\n\n\nPresentation\n1\n1\n5s\n\n\nH&M Segmentation Slides\n1\n1\n3s\n\n\n\nThe home page gets almost every visit, but visitors spend only about 2 seconds there on average, so many leave without clicking further. Visitors who go deeper spend real time on the SEO Setup and Resume pages, which shows the content beyond the home page holds attention once people reach it.\n\n\nDevices\n\n\n\n\n\n\n\n\nFigure 2: Active users by device category\n\n\n\n\n\nTwo thirds of visitors used a desktop (10 users), and one third used a phone (5 users). Desktop sessions were also more often engaged (2 of 3 engaged sessions). This fits a portfolio, since recruiters usually review candidates on a laptop, but a third of visits on mobile means the layout still needs to work well on small screens.\n\n\nLocation\n\nActive users by country, last 7 days\n\n\nCountry\nActive users\n\n\n\n\nUnited States\n8\n\n\nBelarus\n1\n\n\nCzechia\n1\n\n\nGermany\n1\n\n\nIsrael\n1\n\n\nIran\n1\n\n\nNetherlands\n1\n\n\n\nMost real visitors are in the United States. The single visits from six other countries arrived with no referral source and very short sessions, a pattern typical of bots and web crawlers rather than recruiters."
+  },
+  {
+    "objectID": "traffic-analytics.html#data-quality-notes",
+    "href": "traffic-analytics.html#data-quality-notes",
+    "title": "Website Traffic Analytics",
+    "section": "Data Quality Notes",
+    "text": "Data Quality Notes\n\nMy own testing is counted. Some page paths appear without the /Portfolio-Website-Construction/ prefix (for example /, /resume.html, and /marketing-analytics.html). Those views came from my laptop while I previewed the site with quarto preview, so they inflate engagement on those pages.\nLikely bot traffic. The one-user visits from overseas probably come from automated crawlers.\nSmall sample. With only a few days of data, these results show early direction, not firm trends."
+  },
+  {
+    "objectID": "traffic-analytics.html#recommendations",
+    "href": "traffic-analytics.html#recommendations",
+    "title": "Website Traffic Analytics",
+    "section": "Recommendations",
+    "text": "Recommendations\n\nSet up a key event for resume downloads. Mark file_download as a key event in GA4 so I can measure the one action that matters most for a job search.\nStrengthen the home page. Add a clearer call to action near the top, such as “View my work” and “Download my resume,” to move visitors past the 2-second glance.\nPromote with UTM links. Share the site on LinkedIn and in my Instagram bio (missdaisydior) using UTM-tagged links, so those visits show up as their own channels instead of Direct.\nFilter internal traffic. Define my own traffic in GA4 under Admin &gt; Data streams &gt; Configure tag settings &gt; Define internal traffic, then turn on the internal traffic filter.\nKeep testing on mobile. A third of visitors use phones, so check every page on a phone after each update."
+  },
+  {
+    "objectID": "traffic-analytics.html#limitations-and-next-steps",
+    "href": "traffic-analytics.html#limitations-and-next-steps",
+    "title": "Website Traffic Analytics",
+    "section": "Limitations and Next Steps",
+    "text": "Limitations and Next Steps\nThis analysis covers only the first few days after launch, includes some of my own visits, and has no conversion events yet. Next, I will add the resume download key event, filter internal traffic, start UTM-tagged promotion, and revisit these reports after 30 days to compare channels and see whether the home page changes improve engagement."
   },
   {
     "objectID": "marketing-analytics.html",
